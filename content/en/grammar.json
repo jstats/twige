@@ -1094,7 +1094,7 @@
         "The parcel hasn't arrived yet."
       ],
       "trap": {
-        "en": "Don't use 'never' with 'not' ('I haven't never been') — use 'I have never been'. Put 'yet' at the end of negatives and questions, not 'already'.",
+        "en": "Don't use 'never' with 'not' ('I haven't never been') — use 'I have never been'. In negatives and questions, use 'yet' at the end: 'I haven't paid yet', 'Have you paid yet?'.",
         "fr": "Ne combinez pas « never » et « not » : dites « I have never been ». Mettez « yet » en fin de phrase négative ou interrogative.",
         "rw": "Ntukavange 'never' na 'not': vuga 'I have never been'. Shyira 'yet' ku mpera y'ibibazo cyangwa ibihakana."
       },
@@ -2717,7 +2717,7 @@
         ]
       ],
       "examples": [
-        "I go to town by bus, and then I walk on foot.",
+        "I go to town by bus, and then I go the last part on foot.",
         "Please write the email in English.",
         "She is at work until 5 p.m.",
         "My uncle is in hospital, so we are visiting him today."
@@ -2840,7 +2840,7 @@
         }
       ],
       "speak": [
-        "I go to work by bus and walk the last part on foot.",
+        "I go to work by bus and do the last part on foot.",
         "Please write the message in English.",
         "She is at home today."
       ],
@@ -2992,7 +2992,7 @@
           "wrong": "Her brother is engineer in Mombasa.",
           "answerText": "Her brother is an engineer in Mombasa.",
           "feedback": {
-            "en": "Singular jobs always need a/an: an engineer.",
+            "en": "Saying what job someone does needs a/an: he is an engineer.",
             "fr": "Les métiers au singulier prennent toujours a/an : an engineer.",
             "rw": "Imirimo y'umuntu umwe ikenera a/an: an engineer."
           }
@@ -3015,7 +3015,7 @@
       "title": "Countable and uncountable nouns",
       "canDo": "I can use information, advice, money and much/many/a little/a few correctly",
       "rule": {
-        "en": "Some English nouns cannot be counted and have NO plural -s: information, advice, news, money, furniture, luggage, homework, work. Use a singular verb with them, and use some/any/much/a little (not many or a few).",
+        "en": "Some English nouns cannot be counted and have NO plural form: information, advice, news (it ends in -s but is singular: the news is good), money, furniture, luggage, homework. Use a singular verb with them, and use some/any/much/a little (not many or a few).",
         "fr": "Certains noms anglais sont indénombrables et ne prennent JAMAIS de -s : information, advice, news, money, furniture, luggage, homework, work. Ils prennent un verbe au singulier et some/any/much/a little (jamais many ni a few).",
         "rw": "Amazina amwe ntabarika kandi NTAGIRA -s y'ubwinshi: information, advice, news, money, furniture, luggage, homework, work. Akoresha inshinga y'ubumwe, hamwe na some/any/much/a little (si many cyangwa a few)."
       },
@@ -3040,8 +3040,8 @@
         "I have a few questions about the contract."
       ],
       "trap": {
-        "en": "French says 'des informations' and 'des conseils' (plural). In English, NEVER add -s to information, advice, news, furniture, or luggage — say 'some information', 'some advice', 'a piece of advice'.",
-        "fr": "En français on dit « des informations » et « des conseils ». En anglais, jamais de -s à information, advice, news, furniture, luggage : dites « some information », « some advice », « a piece of advice ».",
+        "en": "French says 'des informations' and 'des conseils' (plural). In English, NEVER add -s to information, advice, furniture, or luggage — say 'some information', 'some advice', 'a piece of advice'.",
+        "fr": "En français on dit « des informations » et « des conseils ». En anglais, jamais de -s à information, advice, furniture, luggage (et « news » est singulier : the news is good) : dites « some information », « some advice », « a piece of advice ».",
         "rw": "Mu Gifaransa bavuga 'des informations, des conseils'. Mu Cyongereza NTUKONGEREHO -s kuri information, advice, news, furniture, luggage — vuga 'some information, some advice'."
       },
       "practice": [

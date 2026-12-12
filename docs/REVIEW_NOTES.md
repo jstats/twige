@@ -134,3 +134,20 @@ Still open:
 - **Topic 10 (`g-tense-map`):** Included 8 mixed review practice items, `speak`, and `useIt` alongside the timeline and summary table so all 22 topics share one uniform schema; please confirm if you prefer `g-tense-map` to remain practiceable or be guide-only.
 - **Unit 1 lesson 3 (`polite requests`):** Left without a `grammarTopic` link because modals (`can`, `could`, `should`, `must`) are scheduled for a later round.
 - **Branch status:** Changes are on local branch `grammar` (not pushed to `main` yet, per Netlify credit rule).
+
+---
+
+## 9. Claude review of Grammar basics (12 Dec 2026, branch `grammar-basics`)
+
+Checked: all 35 tests pass; every topic's rule, trap, examples and all 176 practice items read through in English (and the French traps spot-checked); phone-sized browser run as a guest: Today card, Grammar list (22 topics, 4 groups), topic steps, Guide view, and a wrong answer showing feedback and "This will come back in your review"; no page errors. Lesson picker (pick or replay Unit 1 lessons) is present.
+
+Fixed in this pass:
+- `g-prep-phrases`: "walk on foot" (repeats itself) → "go the last part on foot" (example and speak line).
+- `g-countable-uncountable`: *news* ends in -s but is singular, so it no longer appears in the "never add -s" list; the rule now says so (en and fr). Removed *work* from the uncountable list (the plural *works* exists).
+- `g-articles`: feedback "Singular jobs always need a/an" → "Saying what job someone does needs a/an".
+- `g-present-perfect`: clearer trap wording for *yet* in negatives and questions.
+
+Still open:
+- All Kinyarwanda (`rw`) text is AI-written and shows "draft"; her notes on wrong sentences are the review.
+- `g-tense-map` keeps its practice items (fine as a mixed review).
+- Unit 1 lesson 3 has no grammar link until modals are added in a later round.
