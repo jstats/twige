@@ -107,3 +107,30 @@ Still open:
 - `node --check` passed on all `src/*.js`, `sw.js`, and `netlify/functions/pronounce.mjs`.
 - `node --test` passed **29/29** tests, including `tests/reading.test.js` validating the 12 passages (4 `A2`, 4 `A2+`, 4 `B1`), unique IDs, sentence lengths (6–18 words), <= 25-word part splitting, score-free `compactReadingResult`, and `mergeState` preservation of `state.reading`.
 - Action-handler parity check confirmed zero unhandled `data-action` attributes in `src/app.js`, and `git diff` confirmed `src/speech.js`, `netlify/functions/pronounce.mjs`, `src/sync.js`, `src/srs.js`, `src/levelcheck.js`, and existing lesson/level-check JSON files were untouched.
+
+
+---
+
+## 8. Grammar basics feature (12 Dec 2026, branch `grammar`)
+
+### Built
+- **Content (`content/en/grammar.json`):** Added all 22 topics in section 3 order across 4 groups (`Tenses`, `Small words: prepositions`, `Articles and nouns`, `Building sentences`), with `reviewed: false`, British spelling, adult Nairobi life & work examples, optional HTML/CSS timelines and tables, French/Kinyarwanda traps (covering all section 5 traps), 8 mixed practice items (`choice`, `gap`, `order`, `fix`) per topic with `en`/`fr`/`rw` feedback, `speak` sentences, and `useIt` free-writing prompts.
+- **Pure grammar helpers (`src/grammar.js`):** Added `TOPIC_ORDER`, `topicState()`, `nextTopic()`, `markTopicProgress()`, `mergeGrammarState()`, and `grammarWeakTopics()`.
+- **Sync & SRS (`src/store.js`, `src/sync.js`, `src/srs.js`):** Added `state.grammar` to initial/normalized state and `mergeState()` so cross-device progress is preserved; preserved `source: "grammar:<topic id>"` in `srs.add()` so Progress surfaces grammar topics with items in Review.
+- **UI & navigation (`src/app.js`, `src/style.css`):**
+  - Updated the 5-item bottom navigation to `Today`, `Reading`, `Grammar`, `Review`, `Progress`, and moved `My phrasebook` into `Progress`.
+  - Added the `Grammar: next topic` card on `Today`.
+  - Added the grouped `Grammar` list screen (any topic can be opened/replayed in any order, plus a direct `Guide` button for the offline cheat-sheet view).
+  - Added the 5-step `Grammar topic` screen (`Rule`, `Trap`, `Practise`, `Say it`, `Use it`) reusing `renderPracticeStep()`, `speak()`, `record()`, `playback()`, and `check-pron:grammar`.
+  - Linked Unit 1 lesson patterns (`en-u01-l01`, `l02`, `l04`, `l05` in `content/en/unit-01.json`) to their matching grammar topics with a `See the full rule in Grammar` button.
+- **Offline cache (`sw.js`):** Added `/src/grammar.js` and `/content/en/grammar.json` to `ASSETS` and bumped `CACHE` to `twige-v9`.
+
+### Tested & Passed
+- `node --check` passed on `src/app.js`, `src/grammar.js`, `src/sync.js`, `src/store.js`, `src/srs.js`, and `sw.js`.
+- `node --test` passed **35/35** tests, including 5 new tests in `tests/grammar.test.js` validating all 22 topics, section 3 ordering, all 4 practice types per topic, `Unit 1` `grammarTopic` links, `topicState`/`nextTopic` transitions, `mergeState` preservation of `state.grammar`, and `source: "grammar:<topic id>"` in SRS/Progress.
+
+### Notes for Claude's review
+- **Kinyarwanda (`rw`) strings:** All `rule.rw`, `trap.rw`, and `feedback.rw` strings in `content/en/grammar.json` are AI-written (`"reviewed": false` at top level, and the app shows `"Ikinyarwanda: draft"` when Kinyarwanda explanations are selected). Please review grammar terminology in `rw` (e.g. `indagi`, `past participle`).
+- **Topic 10 (`g-tense-map`):** Included 8 mixed review practice items, `speak`, and `useIt` alongside the timeline and summary table so all 22 topics share one uniform schema; please confirm if you prefer `g-tense-map` to remain practiceable or be guide-only.
+- **Unit 1 lesson 3 (`polite requests`):** Left without a `grammarTopic` link because modals (`can`, `could`, `should`, `must`) are scheduled for a later round.
+- **Branch status:** Changes are on local branch `grammar` (not pushed to `main` yet, per Netlify credit rule).

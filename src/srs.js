@@ -24,6 +24,7 @@ export function add(item, date = day(), now = Date.now()) {
     answer: item.answer,
     lang: item.lang || "en",
     tag: item.tag || "everyday",
+    ...(item.source ? { source: item.source } : {}),
     box: 0,
     reps: 0,
     due: addDays(date, 1),

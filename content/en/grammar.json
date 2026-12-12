@@ -1,0 +1,3645 @@
+{
+  "id": "en-grammar",
+  "lang": "en",
+  "reviewed": false,
+  "groups": [
+    {
+      "id": "tenses",
+      "title": "Tenses"
+    },
+    {
+      "id": "prepositions",
+      "title": "Small words: prepositions"
+    },
+    {
+      "id": "articles",
+      "title": "Articles and nouns"
+    },
+    {
+      "id": "sentences",
+      "title": "Building sentences"
+    }
+  ],
+  "topics": [
+    {
+      "id": "g-be",
+      "group": "tenses",
+      "level": "A1",
+      "title": "be: am / is / are (and was / were)",
+      "canDo": "I can describe people, jobs, age, feelings and places with be",
+      "rule": {
+        "en": "Use am, is, are for now, and was, were for the past. English uses be (not have) for age, hunger, thirst, heat and cold.",
+        "fr": "Utilisez am, is, are pour le présent, et was, were pour le passé. L'anglais utilise be (et non have) pour l'âge, la faim, la soif, le chaud et le froid.",
+        "rw": "Koresha am, is, are ku bihe bya none, na was, were ku bihe byashize. Mu Cyongereza bakoresha be (si have) ku myaka, inzara, inyota, ubushyuhe n'ubukonje."
+      },
+      "timeline": {
+        "past": "was / were",
+        "now": "am / is / are",
+        "future": "will be",
+        "active": "now"
+      },
+      "table": [
+        [
+          "I",
+          "am (I'm)",
+          "was"
+        ],
+        [
+          "he / she / it",
+          "is (he's / she's)",
+          "was"
+        ],
+        [
+          "you / we / they",
+          "are (you're / we're)",
+          "were"
+        ]
+      ],
+      "examples": [
+        "I am 35 years old and I live in Kilimani.",
+        "She is an accountant at a clinic.",
+        "We were at the market at 8 a.m.",
+        "Are you hungry after the long journey?"
+      ],
+      "trap": {
+        "en": "French speakers often say 'I have 35 years' or 'I have hungry'. In English say 'I am 35' and 'I am hungry'.",
+        "fr": "En français on dit « J'ai 35 ans » ou « J'ai faim ». En anglais, dites toujours « I am 35 » et « I am hungry ».",
+        "rw": "Abavuga Igifaransa bakunze kuvuga 'I have 35' cyangwa 'I have hungry'. Mu Cyongereza vuga 'I am 35' na 'I am hungry'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "My sister ____ a nurse at the county hospital.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Use 'is' with one person (my sister = she).",
+            "fr": "Utilisez « is » avec une seule personne (my sister = she).",
+            "rw": "Koresha 'is' ku muntu umwe (my sister = she)."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "The children ____ at school yesterday morning.",
+          "options": [
+            "was",
+            "were",
+            "are"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Use 'were' with plural subjects (the children = they) in the past.",
+            "fr": "Utilisez « were » au passé avec un sujet pluriel (the children = they).",
+            "rw": "Koresha 'were' mu bihe byashize ku bwinshi (the children = they)."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "I ____ 34 years old.",
+          "answerText": "am",
+          "feedback": {
+            "en": "English uses 'be' for age: I am 34.",
+            "fr": "L'anglais utilise « be » pour l'âge : I am 34.",
+            "rw": "Icyongereza gikoresha 'be' ku myaka: I am 34."
+          },
+          "hint": "Present form of be with I",
+          "accept": [
+            "'m"
+          ]
+        },
+        {
+          "type": "gap",
+          "prompt": "The bus ____ very late this morning because of the rain.",
+          "answerText": "was",
+          "feedback": {
+            "en": "Use 'was' for singular subjects (the bus = it) in the past.",
+            "fr": "Utilisez « was » au passé avec un sujet singulier.",
+            "rw": "Koresha 'was' ku kintu kimwe mu bihe byashize."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "Are",
+            "you",
+            "ready",
+            "for",
+            "the",
+            "meeting?"
+          ],
+          "answerText": "Are you ready for the meeting?",
+          "feedback": {
+            "en": "Questions with be put Am/Is/Are before the subject.",
+            "fr": "Dans les questions avec be, on place Am/Is/Are avant le sujet.",
+            "rw": "Mu bibazo bya be, Am/Is/Are biza mbere y'ukora igikorwa."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "We",
+            "were",
+            "tired",
+            "after",
+            "work."
+          ],
+          "answerText": "We were tired after work.",
+          "feedback": {
+            "en": "Subject + were + adjective.",
+            "fr": "Sujet + were + adjectif.",
+            "rw": "Ukora + were + imiterere."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the French-style mistake:",
+          "wrong": "I have hungry after the walk.",
+          "answerText": "I am hungry after the walk.",
+          "feedback": {
+            "en": "Use 'am' (not 'have') for feelings like hungry, thirsty, cold, hot.",
+            "fr": "Utilisez « am » (et non « have ») pour la faim, la soif, le froid.",
+            "rw": "Koresha 'am' (si 'have') ku nzara, inyota n'ibindi."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the mistake:",
+          "wrong": "She have 29 years old.",
+          "answerText": "She is 29 years old.",
+          "feedback": {
+            "en": "Use 'is' (not 'have') for someone's age.",
+            "fr": "Utilisez « is » (et non « have ») pour l'âge.",
+            "rw": "Koresha 'is' (si 'have') ku myaka y'umuntu."
+          },
+          "accept": [
+            "She is 29."
+          ]
+        }
+      ],
+      "speak": [
+        "I am 35 years old and I work in Nairobi.",
+        "We were at the office early this morning.",
+        "Are you thirsty? Let's get some water."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences about yourself, your family, or where you were yesterday using am, is, are, was, or were."
+      }
+    },
+    {
+      "id": "g-present-simple",
+      "group": "tenses",
+      "level": "A1",
+      "title": "Present simple: habits and facts",
+      "canDo": "I can talk about my routine, habits and general facts",
+      "rule": {
+        "en": "Use the present simple for habits, routines and facts that are usually true. Add -s or -es for he, she, it. Use do/does for questions and don't/doesn't for negatives.",
+        "fr": "Utilisez le présent simple pour les habitudes, la routine et les faits généraux. Ajoutez -s ou -es avec he, she, it. Utilisez do/does pour les questions et don't/doesn't pour la négation.",
+        "rw": "Koresha present simple ku migenzo, ibikorwa bya buri munsi n'ukuri rusange. Ongeraho -s cyangwa -es kuri he, she, it. Koresha do/does mu bibazo na don't/doesn't mu guhakana."
+      },
+      "timeline": {
+        "past": "earlier",
+        "now": "every day / always",
+        "future": "later",
+        "active": "all"
+      },
+      "table": [
+        [
+          "I / you / we / they",
+          "work",
+          "don't work",
+          "Do you work?"
+        ],
+        [
+          "he / she / it",
+          "works",
+          "doesn't work",
+          "Does she work?"
+        ]
+      ],
+      "examples": [
+        "She works at a bank in Upper Hill.",
+        "I take a matatu to town every morning.",
+        "The clinic opens at 8 a.m. and closes at 5 p.m.",
+        "Does your brother live in Kigali?"
+      ],
+      "trap": {
+        "en": "It is easy to drop the -s on he/she/it: 'She work' → 'She works'. In negatives and questions, the -s moves to does/doesn't: 'Does she work?' (not 'Does she works?').",
+        "fr": "On oublie souvent le -s avec he/she/it : « She work » → « She works ». Dans les questions et négations, le -s passe sur does/doesn't : « Does she work? ».",
+        "rw": "Ni byoroshye kwibagirwa -s kuri he/she/it: 'She work' → 'She works'. Mu bibazo no guhakana, -s ijya kuri does/doesn't: 'Does she work?'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "My neighbour ____ at a school near Ngong Road.",
+          "options": [
+            "teach",
+            "teaches",
+            "teaching"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "With he/she/it, verbs ending in -ch add -es: teaches.",
+            "fr": "Avec he/she/it, les verbes en -ch prennent -es : teaches.",
+            "rw": "Kuri he/she/it, inshinga zirangira na -ch zifata -es: teaches."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "____ your office open on Saturdays?",
+          "options": [
+            "Do",
+            "Does",
+            "Is"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Use 'Does' + base verb for he/she/it questions (your office = it).",
+            "fr": "Utilisez « Does » + verbe de base pour les questions avec he/she/it.",
+            "rw": "Koresha 'Does' mu bibazo kuri he/she/it (your office = it)."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "My husband ____ (work) in Makueni.",
+          "answerText": "works",
+          "feedback": {
+            "en": "My husband = he, so add -s: works.",
+            "fr": "My husband = he, donc on ajoute -s : works.",
+            "rw": "My husband = he, rero ongeraho -s: works."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "I ____ (not / drink) coffee in the evening.",
+          "answerText": "don't drink",
+          "feedback": {
+            "en": "Use don't + base verb with I/you/we/they.",
+            "fr": "Utilisez don't + verbe de base avec I/you/we/they.",
+            "rw": "Koresha don't + inshinga kuri I/you/we/they."
+          },
+          "accept": [
+            "do not drink"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "She",
+            "doesn't",
+            "take",
+            "the",
+            "bus",
+            "on",
+            "Sundays."
+          ],
+          "answerText": "She doesn't take the bus on Sundays.",
+          "feedback": {
+            "en": "After doesn't, use the base verb (take, not takes).",
+            "fr": "Après doesn't, utilisez le verbe de base (take, sans -s).",
+            "rw": "Nyuma ya doesn't, koresha inshinga idafite -s (take)."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "What",
+            "time",
+            "does",
+            "the",
+            "bank",
+            "close?"
+          ],
+          "answerText": "What time does the bank close?",
+          "feedback": {
+            "en": "Question word + does + subject + base verb.",
+            "fr": "Mot interrogatif + does + sujet + verbe de base.",
+            "rw": "Ijambo ribaza + does + ukora + inshinga."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the missing -s:",
+          "wrong": "Grace check her email every morning.",
+          "answerText": "Grace checks her email every morning.",
+          "feedback": {
+            "en": "Grace = she, so the verb needs -s: checks.",
+            "fr": "Grace = she, donc le verbe prend -s : checks.",
+            "rw": "Grace = she, rero inshinga ikeneye -s: checks."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the mistake:",
+          "wrong": "He doesn't likes loud music.",
+          "answerText": "He doesn't like loud music.",
+          "feedback": {
+            "en": "After doesn't, use the base verb without -s: doesn't like.",
+            "fr": "Après doesn't, on met le verbe sans -s : doesn't like.",
+            "rw": "Nyuma ya doesn't, inshinga ntifata -s: doesn't like."
+          }
+        }
+      ],
+      "speak": [
+        "She works at a bank in Upper Hill.",
+        "Do you take the bus to work every day?",
+        "He doesn't work on Sundays."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences about your normal weekday routine."
+      }
+    },
+    {
+      "id": "g-present-continuous",
+      "group": "tenses",
+      "level": "A1",
+      "title": "Present continuous: happening now",
+      "canDo": "I can say what is happening right now and contrast it with habits",
+      "rule": {
+        "en": "Use am/is/are + verb-ing for actions happening right now or around this week. Verbs of state like know, want, need, like usually stay in the present simple.",
+        "fr": "Utilisez am/is/are + verbe-ing pour ce qui se passe maintenant ou cette semaine. Les verbes d'état (know, want, need, like) restent généralement au présent simple.",
+        "rw": "Koresha am/is/are + inshinga-ing ku biri kuba ubu cyangwa muri iki cyumweru. Inshinga nka know, want, need, like zikunda kuguma muri present simple."
+      },
+      "timeline": {
+        "past": "earlier",
+        "now": "am / is / are + -ing",
+        "future": "later",
+        "active": "now"
+      },
+      "table": [
+        [
+          "Happening now / this week",
+          "I am writing a report."
+        ],
+        [
+          "Habit / usually true",
+          "I write reports every Friday."
+        ]
+      ],
+      "examples": [
+        "I'm waiting for the matatu at the stage right now.",
+        "This week we are training two new staff members.",
+        "She usually walks, but today she is taking a taxi.",
+        "I need some help with this form."
+      ],
+      "trap": {
+        "en": "French has only one present tense ('Je travaille') for both habits and right now. In English, choose: 'I work here' (always) vs 'I'm working on the budget' (right now).",
+        "fr": "Le français n'a qu'un présent (« Je travaille ») pour l'habitude et l'instant présent. L'anglais distingue « I work » (habitude) et « I'm working » (en ce moment).",
+        "rw": "Igifaransa gifite indagi imwe kuri byose. Mu Cyongereza hitamo: 'I work' (buri gihe) cyangwa 'I'm working' (ubu)."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "Listen! Someone ____ at the door.",
+          "options": [
+            "knocks",
+            "is knocking",
+            "knock"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'Listen!' shows it is happening right now → is knocking.",
+            "fr": "« Listen! » montre que cela se passe maintenant → is knocking.",
+            "rw": "'Listen!' yerekana ko biri kuba ubu → is knocking."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "I ____ three languages: Kinyarwanda, French and English.",
+          "options": [
+            "am knowing",
+            "know",
+            "knowing"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'know' is a state verb, so use the present simple (know), not -ing.",
+            "fr": "« know » est un verbe d'état : on utilise le présent simple (know).",
+            "rw": "'know' ni inshinga y'imiterere: koresha present simple (know)."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Right now, Grace ____ (prepare) the notes for the meeting.",
+          "answerText": "is preparing",
+          "feedback": {
+            "en": "'Right now' → am/is/are + -ing: is preparing.",
+            "fr": "« Right now » → am/is/are + -ing : is preparing.",
+            "rw": "'Right now' → am/is/are + -ing: is preparing."
+          },
+          "accept": [
+            "'s preparing"
+          ]
+        },
+        {
+          "type": "gap",
+          "prompt": "He usually ____ (drive) to work, but today his car is at the garage.",
+          "answerText": "drives",
+          "feedback": {
+            "en": "'usually' shows a habit → present simple: drives.",
+            "fr": "« usually » indique une habitude → présent simple : drives.",
+            "rw": "'usually' yerekana umugenzo → present simple: drives."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "We",
+            "are",
+            "waiting",
+            "for",
+            "the",
+            "doctor."
+          ],
+          "answerText": "We are waiting for the doctor.",
+          "feedback": {
+            "en": "Subject + are + verb-ing.",
+            "fr": "Sujet + are + verbe-ing.",
+            "rw": "Ukora + are + inshinga-ing."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "Are",
+            "you",
+            "working",
+            "from",
+            "home",
+            "today?"
+          ],
+          "answerText": "Are you working from home today?",
+          "feedback": {
+            "en": "Questions put Are/Is/Am before the subject.",
+            "fr": "Dans les questions, Are/Is/Am se place avant le sujet.",
+            "rw": "Mu bibazo, Are/Is/Am biza mbere y'ukora."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the tense for right now:",
+          "wrong": "Wait, I look for my keys.",
+          "answerText": "Wait, I am looking for my keys.",
+          "feedback": {
+            "en": "For an action happening right now, use am/is/are + -ing.",
+            "fr": "Pour une action en cours maintenant, utilisez am/is/are + -ing.",
+            "rw": "Ku gikorwa kiri kuba ubu, koresha am/is/are + -ing."
+          },
+          "accept": [
+            "Wait, I'm looking for my keys."
+          ]
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the state verb:",
+          "wrong": "I am wanting a cup of tea now.",
+          "answerText": "I want a cup of tea now.",
+          "feedback": {
+            "en": "Verbs like want, need, know, like stay in the present simple.",
+            "fr": "Les verbes comme want, need, know, like restent au présent simple.",
+            "rw": "Inshinga nka want, need, know, like ziguma muri present simple."
+          }
+        }
+      ],
+      "speak": [
+        "I'm waiting for the bus right now.",
+        "She usually works in town, but today she is working from home.",
+        "Are you preparing the report this afternoon?"
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write two sentences about what you usually do, and two about what you are doing today."
+      }
+    },
+    {
+      "id": "g-past-simple",
+      "group": "tenses",
+      "level": "A2",
+      "title": "Past simple: regular and irregular verbs",
+      "canDo": "I can talk about finished events in the past",
+      "rule": {
+        "en": "Use the past simple for finished actions at a past time (yesterday, last week, in 2022). Regular verbs add -ed; common irregular verbs change form (go → went, see → saw). Use did / didn't + base verb in questions and negatives.",
+        "fr": "Utilisez le passé simple anglais pour des actions terminées (yesterday, last week). Les verbes réguliers prennent -ed ; les irréguliers changent (go → went). Dans les questions et négations, utilisez did / didn't + verbe de base.",
+        "rw": "Koresha past simple ku bikorwa byarangiye mu gihe cyashize (yesterday, last week). Inshinga zisanzwe zifata -ed; izidasanzwe zirahinduka (go → went). Mu bibazo no guhakana koresha did / didn't + inshinga shingiro."
+      },
+      "timeline": {
+        "past": "worked / went (finished)",
+        "now": "now",
+        "future": "future",
+        "active": "past"
+      },
+      "table": [
+        [
+          "go → went",
+          "see → saw",
+          "come → came",
+          "take → took"
+        ],
+        [
+          "give → gave",
+          "get → got",
+          "make → made",
+          "have → had"
+        ],
+        [
+          "buy → bought",
+          "bring → brought",
+          "think → thought",
+          "tell → told"
+        ],
+        [
+          "say → said",
+          "pay → paid",
+          "send → sent",
+          "spend → spent"
+        ],
+        [
+          "leave → left",
+          "meet → met",
+          "read → read",
+          "write → wrote"
+        ],
+        [
+          "speak → spoke",
+          "drive → drove",
+          "eat → ate",
+          "drink → drank"
+        ],
+        [
+          "find → found",
+          "lose → lost",
+          "keep → kept",
+          "sleep → slept"
+        ],
+        [
+          "do → did",
+          "know → knew"
+        ]
+      ],
+      "examples": [
+        "I sent the invoice yesterday afternoon.",
+        "We went to the clinic on Monday morning.",
+        "Did you see the message from the school?",
+        "She didn't buy bread because the shop was closed."
+      ],
+      "trap": {
+        "en": "Never use a past form after did or didn't: say 'Did you go?' and 'I didn't go' (never 'did went' or 'didn't went'). Also, French passé composé with a finished time ('J'ai vu Grace hier') is past simple in English ('I saw Grace yesterday').",
+        "fr": "N'utilisez jamais le passé après did ou didn't : « Did you go? » et « I didn't go » (jamais « did went »). Et le passé composé avec un moment terminé (« hier ») se traduit par le past simple : « I saw Grace yesterday ».",
+        "rw": "Ntuzigere ukoresha inshinga yo mu gihe cyashize nyuma ya did cyangwa didn't: vuga 'Did you go?' na 'I didn't go' (ntabwo ari 'did went')."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "Yesterday I ____ the manager about the schedule.",
+          "options": [
+            "tell",
+            "told",
+            "telled"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'tell' is irregular: tell → told.",
+            "fr": "« tell » est irrégulier : tell → told.",
+            "rw": "'tell' ntihinduka mu buryo busanzwe: tell → told."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "____ you finish the report last night?",
+          "options": [
+            "Did",
+            "Were",
+            "Do"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "Use 'Did' + base verb for past simple questions.",
+            "fr": "Utilisez « Did » + verbe de base pour les questions au passé.",
+            "rw": "Koresha 'Did' + inshinga shingiro mu bibazo byo mu gihe cyashize."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "We ____ (buy) fruit and vegetables at the market on Saturday.",
+          "answerText": "bought",
+          "feedback": {
+            "en": "'buy' is irregular: buy → bought.",
+            "fr": "« buy » est irrégulier : buy → bought.",
+            "rw": "'buy' mu gihe cyashize ni bought."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "She ____ (not / come) to the office yesterday.",
+          "answerText": "didn't come",
+          "feedback": {
+            "en": "Use didn't + base verb (come, not came).",
+            "fr": "Utilisez didn't + verbe de base (come, et non came).",
+            "rw": "Koresha didn't + inshinga shingiro (come, si came)."
+          },
+          "accept": [
+            "did not come"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "Where",
+            "did",
+            "you",
+            "go",
+            "yesterday?"
+          ],
+          "answerText": "Where did you go yesterday?",
+          "feedback": {
+            "en": "Question word + did + subject + base verb (go).",
+            "fr": "Mot interrogatif + did + sujet + verbe de base (go).",
+            "rw": "Ijambo ribaza + did + ukora + inshinga shingiro (go)."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I",
+            "left",
+            "home",
+            "at",
+            "seven",
+            "o'clock."
+          ],
+          "answerText": "I left home at seven o'clock.",
+          "feedback": {
+            "en": "leave → left in the past simple.",
+            "fr": "leave → left au passé simple.",
+            "rw": "leave → left mu gihe cyashize."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the double past:",
+          "wrong": "Did you went to the bank this morning?",
+          "answerText": "Did you go to the bank this morning?",
+          "feedback": {
+            "en": "After 'did', always use the base verb: go, not went.",
+            "fr": "Après « did », utilisez toujours le verbe de base : go, jamais went.",
+            "rw": "Nyuma ya 'did', koresha buri gihe inshinga shingiro: go, si went."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the mistake:",
+          "wrong": "I didn't saw him at the bus stop.",
+          "answerText": "I didn't see him at the bus stop.",
+          "feedback": {
+            "en": "After 'didn't', use the base verb: see, not saw.",
+            "fr": "Après « didn't », utilisez le verbe de base : see, pas saw.",
+            "rw": "Nyuma ya 'didn't', koresha inshinga shingiro: see, si saw."
+          }
+        }
+      ],
+      "speak": [
+        "I sent the email yesterday afternoon.",
+        "Did you go to the clinic on Monday?",
+        "We didn't have time to stop at the shop."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences about what you did yesterday (include at least one negative or question)."
+      }
+    },
+    {
+      "id": "g-past-continuous",
+      "group": "tenses",
+      "level": "A2",
+      "title": "Past continuous: I was cooking when she called",
+      "canDo": "I can describe an action in progress in the past when another event happened",
+      "rule": {
+        "en": "Use was/were + verb-ing for an action in progress in the past. Often a shorter action in the past simple interrupts it: I was cooking when she called.",
+        "fr": "Utilisez was/were + verbe-ing pour une action en cours dans le passé. Une action plus courte au past simple vient souvent l'interrompre : I was cooking when she called.",
+        "rw": "Koresha was/were + inshinga-ing ku gikorwa cyari kiri kuba mu gihe cyashize. Akenshi igikorwa gito muri past simple kiracyinjiramo: I was cooking when she called."
+      },
+      "timeline": {
+        "past": "was cooking → [called]",
+        "now": "now",
+        "future": "future",
+        "active": "past"
+      },
+      "table": [
+        [
+          "Long background action",
+          "I was walking to the stage"
+        ],
+        [
+          "Short interrupting action",
+          "when it started to rain."
+        ]
+      ],
+      "examples": [
+        "I was cooking supper when my sister called.",
+        "We were waiting for the bus at 7:30 a.m.",
+        "She was reading the contract while I was checking the numbers.",
+        "What were you doing when the power went off?"
+      ],
+      "trap": {
+        "en": "French uses the imparfait ('Je cuisinais quand elle a appelé'). In English, don't use simple past for the background action: say 'I was cooking when she called', not 'I cooked when she called'.",
+        "fr": "Comme l'imparfait français (« Je cuisinais quand elle a appelé »), utilisez was/were + -ing pour l'action en cours : « I was cooking when she called ».",
+        "rw": "Nka imparfait mu Gifaransa, koresha was/were + -ing ku gikorwa cyari gikomeza: 'I was cooking when she called'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "I ____ to town when my phone rang.",
+          "options": [
+            "walked",
+            "was walking",
+            "am walking"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "The walking was in progress when the phone rang → was walking.",
+            "fr": "La marche était en cours quand le téléphone a sonné → was walking.",
+            "rw": "Kugenda byari biri kuba ubwo telefoni yasonaga → was walking."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "They were having lunch when the client ____.",
+          "options": [
+            "arrived",
+            "was arriving",
+            "arrives"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "The client's arrival is the short interrupting action → past simple: arrived.",
+            "fr": "L'arrivée du client est l'action courte qui interrompt → arrived.",
+            "rw": "Kuhagera k'umukiriya ni igikorwa gito cyinjiyemo → arrived."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "At 8 p.m. last night, we ____ (watch) the news.",
+          "answerText": "were watching",
+          "feedback": {
+            "en": "With 'we' in the past continuous, use were + -ing.",
+            "fr": "Avec « we » au passé continu, utilisez were + -ing.",
+            "rw": "Kuri 'we' muri past continuous, koresha were + -ing."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "She ____ (not / listen) when the announcer called her name.",
+          "answerText": "wasn't listening",
+          "feedback": {
+            "en": "With 'she' negative, use wasn't + -ing.",
+            "fr": "À la forme négative avec « she », utilisez wasn't + -ing.",
+            "rw": "Mu guhakana kuri 'she', koresha wasn't + -ing."
+          },
+          "accept": [
+            "was not listening"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I",
+            "was",
+            "checking",
+            "my",
+            "email",
+            "when",
+            "you",
+            "arrived."
+          ],
+          "answerText": "I was checking my email when you arrived.",
+          "feedback": {
+            "en": "Background action (was checking) + when + short action (arrived).",
+            "fr": "Action en cours (was checking) + when + action courte (arrived).",
+            "rw": "Igikorwa cyari kiri kuba (was checking) + when + igikorwa gito (arrived)."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "What",
+            "were",
+            "you",
+            "doing",
+            "at",
+            "noon?"
+          ],
+          "answerText": "What were you doing at noon?",
+          "feedback": {
+            "en": "Question word + were + subject + verb-ing.",
+            "fr": "Mot interrogatif + were + sujet + verbe-ing.",
+            "rw": "Ijambo ribaza + were + ukora + inshinga-ing."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the background action:",
+          "wrong": "I slept when the alarm went off.",
+          "answerText": "I was sleeping when the alarm went off.",
+          "feedback": {
+            "en": "Sleeping was in progress when the alarm went off → was sleeping.",
+            "fr": "Dormir était en cours quand le réveil a sonné → was sleeping.",
+            "rw": "Gusinzira byari biri kuba ubwo isaha yasonaga → was sleeping."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the auxiliary:",
+          "wrong": "He were driving home in heavy traffic.",
+          "answerText": "He was driving home in heavy traffic.",
+          "feedback": {
+            "en": "With 'he', use 'was' (not 'were').",
+            "fr": "Avec « he », utilisez « was » (et non « were »).",
+            "rw": "Kuri 'he', koresha 'was' (si 'were')."
+          }
+        }
+      ],
+      "speak": [
+        "I was cooking supper when she called.",
+        "We were waiting for the matatu when it started to rain.",
+        "What were you doing when the power went off?"
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write two sentences about something you were doing when something else happened."
+      }
+    },
+    {
+      "id": "g-future",
+      "group": "tenses",
+      "level": "A2",
+      "title": "The future: will, going to, present continuous",
+      "canDo": "I can choose will, going to or present continuous for future plans and promises",
+      "rule": {
+        "en": "Use will ('ll) for a decision or promise made now. Use going to for a plan already made, or something you can see coming. Use present continuous for a fixed arrangement with a time or place.",
+        "fr": "Utilisez will ('ll) pour une décision ou promesse prise maintenant. Utilisez going to pour un projet déjà décidé ou quelque chose d'imminent. Utilisez le présent continu pour un rendez-vous fixé.",
+        "rw": "Koresha will ('ll) ku cyemezo cyangwa isezerano ufatiye ako kanya. Koresha going to ku mugambi wateguye cyangwa ikigaragara ko kigiye kuba. Koresha present continuous kuri gahunda ifite isaha n'ahantu."
+      },
+      "timeline": {
+        "past": "past",
+        "now": "now (decide: will)",
+        "future": "plan (going to) / fixed (am -ing)",
+        "active": "future"
+      },
+      "table": [
+        [
+          "Decision / promise now",
+          "I'll call you back in five minutes."
+        ],
+        [
+          "Plan / prediction from clues",
+          "I'm going to look for a new flat. Look at those clouds — it's going to rain."
+        ],
+        [
+          "Fixed arrangement",
+          "I'm meeting the dentist on Wednesday at 3:30."
+        ]
+      ],
+      "examples": [
+        "I'll call you as soon as I arrive.",
+        "We are going to visit my aunt in Nakuru this weekend.",
+        "I'm meeting the accountant tomorrow at 10 a.m.",
+        "Look at that traffic — we're going to be late."
+      ],
+      "trap": {
+        "en": "After when, as soon as, and if, English uses the present simple, not will: 'When I arrive' (not 'When I will arrive'). French says 'Quand j'arriverai', so this is an easy mistake.",
+        "fr": "Après when, as soon as et if, l'anglais met le présent simple, jamais will : « When I arrive » (et non « When I will arrive », même si on dit « Quand j'arriverai » en français).",
+        "rw": "Nyuma ya when, as soon as, na if, Icyongereza gikoresha indagi (present simple), si will: 'When I arrive' (si 'When I will arrive')."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "The phone is ringing. — Don't worry, I ____ it.",
+          "options": [
+            "am getting",
+            "will get",
+            "going to get"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "A decision made right at the moment of speaking → will ('ll).",
+            "fr": "Une décision prise au moment où l'on parle → will ('ll).",
+            "rw": "Icyemezo gifashwe ako kanya uvuga → will ('ll)."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "Look at those dark clouds! It ____ rain.",
+          "options": [
+            "is going to",
+            "will",
+            "is"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "Something we can see coming from evidence → going to.",
+            "fr": "Quelque chose que l'on voit venir → going to.",
+            "rw": "Ikintu kigaragara mu bimenyetso ko kigiye kuba → going to."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "I'll call you as soon as I ____ (arrive) at the office.",
+          "answerText": "arrive",
+          "feedback": {
+            "en": "After 'as soon as', use the present simple, not 'will'.",
+            "fr": "Après « as soon as », utilisez le présent simple, pas « will ».",
+            "rw": "Nyuma ya 'as soon as', koresha present simple, si 'will'."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "We ____ (meet) the landlord at 4 p.m. tomorrow — it's in my calendar.",
+          "answerText": "are meeting",
+          "feedback": {
+            "en": "A fixed arrangement with a time/place often uses the present continuous.",
+            "fr": "Un rendez-vous fixé utilise souvent le présent continu.",
+            "rw": "Gahunda ifite isaha n'ahantu ikunze gukoresha present continuous."
+          },
+          "accept": [
+            "'re meeting",
+            "are going to meet"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I'm",
+            "going",
+            "to",
+            "start",
+            "a",
+            "new",
+            "course",
+            "next",
+            "month."
+          ],
+          "answerText": "I'm going to start a new course next month.",
+          "feedback": {
+            "en": "Subject + am/is/are + going to + base verb.",
+            "fr": "Sujet + am/is/are + going to + verbe de base.",
+            "rw": "Ukora + am/is/are + going to + inshinga."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I'll",
+            "send",
+            "you",
+            "the",
+            "receipt",
+            "tonight."
+          ],
+          "answerText": "I'll send you the receipt tonight.",
+          "feedback": {
+            "en": "Promise made now → I'll + base verb.",
+            "fr": "Promesse faite maintenant → I'll + verbe de base.",
+            "rw": "Isezerano rya none → I'll + inshinga."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the future after when:",
+          "wrong": "When I will get home, I'll message you.",
+          "answerText": "When I get home, I'll message you.",
+          "feedback": {
+            "en": "After 'when', use present simple ('When I get home'), not 'will'.",
+            "fr": "Après « when », utilisez le présent simple (« When I get home »), pas « will ».",
+            "rw": "Nyuma ya 'when', koresha present simple ('When I get home'), si 'will'."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the missing 'to':",
+          "wrong": "She is going buy a new phone this week.",
+          "answerText": "She is going to buy a new phone this week.",
+          "feedback": {
+            "en": "The form is 'going to' + base verb.",
+            "fr": "La forme est « going to » + verbe de base.",
+            "rw": "Imiterere ni 'going to' + inshinga shingiro."
+          }
+        }
+      ],
+      "speak": [
+        "I'll call you as soon as I arrive.",
+        "I'm meeting Grace at 10 o'clock tomorrow.",
+        "We're going to visit my family at the weekend."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write one promise for today (will), one plan for this month (going to), and one fixed appointment."
+      }
+    },
+    {
+      "id": "g-present-perfect",
+      "group": "tenses",
+      "level": "A2–B1",
+      "title": "Present perfect: ever / never, just, already, yet",
+      "canDo": "I can talk about life experience and recent news without saying when",
+      "rule": {
+        "en": "Form the present perfect with have/has + past participle (worked, been, seen, done). Use it for life experience (ever, never) and recent actions with a result now (just, already, yet).",
+        "fr": "Formez le present perfect avec have/has + participe passé. Utilisez-le pour l'expérience de vie (ever, never) et les actions récentes liées au présent (just, already, yet).",
+        "rw": "Present perfect ikorwa na have/has + past participle. Ikoreshwa ku byo wanyuzemo mu buzima (ever, never) no ku byabaye vuba bifite ingaruka ubu (just, already, yet)."
+      },
+      "timeline": {
+        "past": "sometime before now",
+        "now": "have / has + past participle (result now)",
+        "future": "future",
+        "active": "past-to-now"
+      },
+      "table": [
+        [
+          "ever / never",
+          "Have you ever been to Mombasa? / I have never been there."
+        ],
+        [
+          "just",
+          "She has just left the office. (a moment ago)"
+        ],
+        [
+          "already",
+          "I have already paid the bill. (sooner than expected)"
+        ],
+        [
+          "yet (questions & negatives)",
+          "Have you finished yet? / I haven't finished yet."
+        ]
+      ],
+      "examples": [
+        "Have you ever worked with an international team?",
+        "I have just sent the WhatsApp message.",
+        "She has already booked the appointment.",
+        "The parcel hasn't arrived yet."
+      ],
+      "trap": {
+        "en": "Don't use 'never' with 'not' ('I haven't never been') — use 'I have never been'. Put 'yet' at the end of negatives and questions, not 'already'.",
+        "fr": "Ne combinez pas « never » et « not » : dites « I have never been ». Mettez « yet » en fin de phrase négative ou interrogative.",
+        "rw": "Ntukavange 'never' na 'not': vuga 'I have never been'. Shyira 'yet' ku mpera y'ibibazo cyangwa ibihakana."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "Have you ____ visited Kigali?",
+          "options": [
+            "ever",
+            "never",
+            "yet"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "Use 'ever' in questions about life experience.",
+            "fr": "Utilisez « ever » dans les questions sur l'expérience de vie.",
+            "rw": "Koresha 'ever' mu bibazo ku byo wanyuzemo mu buzima."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "I haven't checked my messages ____.",
+          "options": [
+            "already",
+            "just",
+            "yet"
+          ],
+          "answer": 2,
+          "feedback": {
+            "en": "Use 'yet' at the end of negative sentences and questions.",
+            "fr": "Utilisez « yet » à la fin des phrases négatives et des questions.",
+            "rw": "Koresha 'yet' ku mpera y'interuro zihakana n'ibibazo."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "She ____ (just / finish) her phone call.",
+          "answerText": "has just finished",
+          "feedback": {
+            "en": "With 'she', use has + just + past participle.",
+            "fr": "Avec « she », utilisez has + just + participe passé.",
+            "rw": "Kuri 'she', koresha has + just + past participle."
+          },
+          "accept": [
+            "'s just finished"
+          ]
+        },
+        {
+          "type": "gap",
+          "prompt": "We have ____ (never / eat) at that restaurant.",
+          "answerText": "never eaten",
+          "feedback": {
+            "en": "Irregular past participle of eat is eaten.",
+            "fr": "Le participe passé irrégulier de eat est eaten.",
+            "rw": "Past participle ya eat ni eaten."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "Have",
+            "you",
+            "already",
+            "paid",
+            "the",
+            "water",
+            "bill?"
+          ],
+          "answerText": "Have you already paid the water bill?",
+          "feedback": {
+            "en": "Have + subject + already + past participle.",
+            "fr": "Have + sujet + already + participe passé.",
+            "rw": "Have + ukora + already + past participle."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "He",
+            "has",
+            "worked",
+            "in",
+            "two",
+            "different",
+            "hospitals."
+          ],
+          "answerText": "He has worked in two different hospitals.",
+          "feedback": {
+            "en": "He + has + past participle.",
+            "fr": "He + has + participe passé.",
+            "rw": "He + has + past participle."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the double negative:",
+          "wrong": "I haven't never lost my ID card.",
+          "answerText": "I have never lost my ID card.",
+          "feedback": {
+            "en": "Use 'have never' (one negative), not 'haven't never'.",
+            "fr": "Utilisez « have never » (une seule négation), pas « haven't never ».",
+            "rw": "Koresha 'have never' (ihakana rimwe), si 'haven't never'."
+          },
+          "accept": [
+            "I've never lost my ID card."
+          ]
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the past participle:",
+          "wrong": "She has already wrote the email.",
+          "answerText": "She has already written the email.",
+          "feedback": {
+            "en": "write → wrote (past) → written (past participle).",
+            "fr": "write → wrote (passé) → written (participe passé).",
+            "rw": "write → wrote (byashize) → written (past participle)."
+          }
+        }
+      ],
+      "speak": [
+        "I have just sent the email.",
+        "Have you finished the report yet?",
+        "She has never worked in a bank before."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences using just, already, yet, or never about things you have or haven't done this week."
+      }
+    },
+    {
+      "id": "g-present-perfect-vs-past",
+      "group": "tenses",
+      "level": "B1",
+      "title": "Present perfect vs past simple",
+      "canDo": "I can choose between present perfect and past simple when talking about the past",
+      "rule": {
+        "en": "When a past time is finished (yesterday, last week, on Monday, in 2019, at 8 a.m.), English must use the past simple. Use the present perfect when the time is not finished (today, this week) or not mentioned.",
+        "fr": "Quand le moment passé est terminé (yesterday, last week, in 2019), l'anglais exige le past simple. Utilisez le present perfect quand le moment n'est pas terminé (today, this week) ou n'est pas précisé.",
+        "rw": "Iyo igihe cyashize cyarangiye (yesterday, last week, in 2019), Icyongereza gikoresha past simple. Koresha present perfect iyo igihe kitararangira (today, this week) cyangwa kitavuzwe."
+      },
+      "timeline": {
+        "past": "Past simple: yesterday / in 2019",
+        "now": "Present perfect: no finished time / today",
+        "future": "future",
+        "active": "past"
+      },
+      "table": [
+        [
+          "Finished time → Past simple",
+          "I saw Grace yesterday. / We moved here in 2021."
+        ],
+        [
+          "No finished time / still open → Present perfect",
+          "I've seen Grace this week. / Have you ever been to Kisumu?"
+        ]
+      ],
+      "examples": [
+        "I saw Grace yesterday at the market.",
+        "I have seen Grace twice this week.",
+        "She arrived in Nairobi in 2020.",
+        "Have you spoken to the landlord yet?"
+      ],
+      "trap": {
+        "en": "French passé composé ('J'ai vu Grace hier') looks like 'I have seen', so learners say 'I have seen Grace yesterday'. In English, 'yesterday' forces the past simple: 'I saw Grace yesterday'.",
+        "fr": "Le passé composé (« J'ai vu Grace hier ») ressemble au present perfect, mais avec un moment terminé (« hier »), il faut le past simple : « I saw Grace yesterday ».",
+        "rw": "Passé composé yo mu Gifaransa ('J'ai vu Grace hier') isa na present perfect, ariko iyo hari igihe cyarangiye ('yesterday') koresha past simple: 'I saw Grace yesterday'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "I ____ my cousin in Kigali last December.",
+          "options": [
+            "have visited",
+            "visited",
+            "visit"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'last December' is a finished time → past simple: visited.",
+            "fr": "« last December » est un moment terminé → past simple : visited.",
+            "rw": "'last December' ni igihe cyarangiye → past simple: visited."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "____ the new clinic on Ngong Road yet?",
+          "options": [
+            "Did you visit",
+            "Have you visited",
+            "Do you visit"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'yet' with no finished past time → present perfect: Have you visited.",
+            "fr": "« yet » sans moment passé terminé → present perfect : Have you visited.",
+            "rw": "'yet' nta gihe cyashize kirangiye → present perfect: Have you visited."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "She ____ (send) the application two days ago.",
+          "answerText": "sent",
+          "feedback": {
+            "en": "'two days ago' is a finished time → past simple: sent.",
+            "fr": "« two days ago » est terminé → past simple : sent.",
+            "rw": "'two days ago' ni igihe cyarangiye → past simple: sent."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "We ____ (have) three power cuts so far this month.",
+          "answerText": "have had",
+          "feedback": {
+            "en": "'so far this month' is not finished → present perfect: have had.",
+            "fr": "« so far this month » n'est pas terminé → present perfect : have had.",
+            "rw": "'so far this month' ntikirarangira → present perfect: have had."
+          },
+          "accept": [
+            "'ve had"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "When",
+            "did",
+            "you",
+            "move",
+            "to",
+            "Nairobi?"
+          ],
+          "answerText": "When did you move to Nairobi?",
+          "feedback": {
+            "en": "'When...?' asks about a finished past time → past simple (did you move).",
+            "fr": "« When...? » demande un moment passé → past simple (did you move).",
+            "rw": "'When...?' ibaza igihe cyashize → past simple (did you move)."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I",
+            "have",
+            "never",
+            "seen",
+            "that",
+            "film."
+          ],
+          "answerText": "I have never seen that film.",
+          "feedback": {
+            "en": "Life experience with no finished time → present perfect.",
+            "fr": "Expérience sans date précise → present perfect.",
+            "rw": "Ubunararibonye nta gihe cyarangiye → present perfect."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the French-style tense:",
+          "wrong": "I have seen Grace yesterday morning.",
+          "answerText": "I saw Grace yesterday morning.",
+          "feedback": {
+            "en": "'yesterday morning' is finished → use past simple: saw.",
+            "fr": "« yesterday morning » est terminé → utilisez le past simple : saw.",
+            "rw": "'yesterday morning' yarangiye → koresha past simple: saw."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the tense:",
+          "wrong": "She has graduated from university in 2019.",
+          "answerText": "She graduated from university in 2019.",
+          "feedback": {
+            "en": "'in 2019' is a finished time → use past simple: graduated.",
+            "fr": "« in 2019 » est un moment terminé → utilisez le past simple : graduated.",
+            "rw": "'in 2019' ni igihe cyarangiye → koresha past simple: graduated."
+          }
+        }
+      ],
+      "speak": [
+        "I saw Grace yesterday at the market.",
+        "Have you spoken to the manager yet?",
+        "When did you arrive in Nairobi?"
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write two sentences with a finished past time (yesterday, last week) and two without a finished time (this week, ever, yet)."
+      }
+    },
+    {
+      "id": "g-for-since-ago",
+      "group": "tenses",
+      "level": "B1",
+      "title": "for, since, ago with tenses",
+      "canDo": "I can say how long something has continued using for, since and ago",
+      "rule": {
+        "en": "Use for + a length of time (for five years) and since + a starting point (since 2021) with the present perfect for things that started in the past and continue now. Use ago + past simple for a finished point in the past (five years ago).",
+        "fr": "Utilisez for + durée (for five years) et since + point de départ (since 2021) avec le present perfect quand l'action continue maintenant. Utilisez ago + past simple pour un moment terminé (five years ago).",
+        "rw": "Koresha for + igihe (for five years) na since + intangiriro (since 2021) hamwe na present perfect iyo igikorwa kigikomeza ubu. Koresha ago + past simple ku gihe cyarangiye (five years ago)."
+      },
+      "timeline": {
+        "past": "started 2021 (5 years ago)",
+        "now": "still living here (have lived for 5 years / since 2021)",
+        "future": "future",
+        "active": "past-to-now"
+      },
+      "table": [
+        [
+          "for + length of time",
+          "I have lived here for five years."
+        ],
+        [
+          "since + starting point",
+          "I have lived here since 2021."
+        ],
+        [
+          "ago + past simple",
+          "I moved here five years ago."
+        ]
+      ],
+      "examples": [
+        "I have lived in Nairobi for five years.",
+        "She has worked at that clinic since 2022.",
+        "We moved to this flat two years ago.",
+        "How long have you known your neighbour?"
+      ],
+      "trap": {
+        "en": "French says 'J'habite ici depuis cinq ans' (present tense + depuis). In English, never say 'I live here since five years' — say 'I have lived here for five years' (or 'since 2021').",
+        "fr": "En français on dit « J'habite ici depuis cinq ans ». En anglais, ne dites jamais « I live here since five years » : utilisez le present perfect + for (durée) ou since (point de départ) : « I have lived here for five years ».",
+        "rw": "Mu Gifaransa bavuga 'J'habite ici depuis cinq ans'. Mu Cyongereza ntuvuge 'I live here since five years' — vuga 'I have lived here for five years'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "She has worked at the bank ____ 2020.",
+          "options": [
+            "for",
+            "since",
+            "ago"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "2020 is a starting point → since 2020.",
+            "fr": "2020 est un point de départ → since 2020.",
+            "rw": "2020 ni intangiriro → since 2020."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "We have waited for the bus ____ thirty minutes.",
+          "options": [
+            "since",
+            "for",
+            "ago"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Thirty minutes is a length of time → for thirty minutes.",
+            "fr": "Trente minutes est une durée → for thirty minutes.",
+            "rw": "Iminota mirongo itatu ni uburebure bw'igihe → for thirty minutes."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "I ____ (live) in this neighbourhood for four years.",
+          "answerText": "have lived",
+          "feedback": {
+            "en": "Started in the past and still true now → present perfect: have lived.",
+            "fr": "Commencé dans le passé et toujours vrai → present perfect : have lived.",
+            "rw": "Byatangiye mu gihe cyashize kandi biracyariho ubu → present perfect: have lived."
+          },
+          "accept": [
+            "'ve lived",
+            "have been living",
+            "'ve been living"
+          ]
+        },
+        {
+          "type": "gap",
+          "prompt": "He left the office ten minutes ____.",
+          "answerText": "ago",
+          "feedback": {
+            "en": "With past simple (left) + length of time, use ago.",
+            "fr": "Avec le past simple (left) + durée, utilisez ago.",
+            "rw": "Hamwe na past simple (left) + igihe, koresha ago."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "How",
+            "long",
+            "have",
+            "you",
+            "had",
+            "this",
+            "phone?"
+          ],
+          "answerText": "How long have you had this phone?",
+          "feedback": {
+            "en": "How long + have + subject + past participle.",
+            "fr": "How long + have + sujet + participe passé.",
+            "rw": "How long + have + ukora + past participle."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "They",
+            "have",
+            "been",
+            "married",
+            "since",
+            "May."
+          ],
+          "answerText": "They have been married since May.",
+          "feedback": {
+            "en": "May is a starting point → since May.",
+            "fr": "Mai est un point de départ → since May.",
+            "rw": "May ni intangiriro → since May."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the French-style sentence:",
+          "wrong": "I live here since five years.",
+          "answerText": "I have lived here for five years.",
+          "feedback": {
+            "en": "Use present perfect (have lived) + for (five years is a length of time).",
+            "fr": "Utilisez le present perfect (have lived) + for (cinq ans est une durée).",
+            "rw": "Koresha present perfect (have lived) + for (imyaka itanu ni uburebure bw'igihe)."
+          },
+          "accept": [
+            "I've lived here for five years.",
+            "I have been living here for five years."
+          ]
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the time word:",
+          "wrong": "We arrived in Kenya since three years.",
+          "answerText": "We arrived in Kenya three years ago.",
+          "feedback": {
+            "en": "With a finished past verb (arrived), use 'three years ago'.",
+            "fr": "Avec un verbe au passé terminé (arrived), utilisez « three years ago ».",
+            "rw": "Hamwe n'inshinga yarangiye (arrived), koresha 'three years ago'."
+          }
+        }
+      ],
+      "speak": [
+        "I have lived here for five years.",
+        "She has worked at the clinic since 2022.",
+        "We moved to this neighbourhood two years ago."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences about your home, work, or study using for, since, and ago."
+      }
+    },
+    {
+      "id": "g-tense-map",
+      "group": "tenses",
+      "level": "review",
+      "title": "Tense map: all tenses on one timeline",
+      "canDo": "I can see how all the main English tenses fit together in time",
+      "rule": {
+        "en": "This review page puts all the tenses together on one timeline. Use it as a quick map whenever you are unsure which tense to pick.",
+        "fr": "Cette page récapitulative rassemble tous les temps sur une seule ligne du temps. Utilisez-la comme repère rapide quand vous hésitez.",
+        "rw": "Iri somo ry'isubiramo rishyira ibihe byose hamwe ku murongo umwe w'igihe. Rikoreshe nk'ikarita igufasha guhitamo igihe gikwiye."
+      },
+      "timeline": {
+        "past": "Past simple / Past continuous",
+        "now": "Present simple / continuous / Present perfect",
+        "future": "will / going to / Present continuous",
+        "active": "all"
+      },
+      "table": [
+        [
+          "Past simple",
+          "I worked yesterday.",
+          "Finished past time"
+        ],
+        [
+          "Past continuous",
+          "I was working when you called.",
+          "In progress in the past"
+        ],
+        [
+          "Present perfect",
+          "I have worked here for 5 years.",
+          "Past up to now / no finished time"
+        ],
+        [
+          "Present simple",
+          "I work every day.",
+          "Habit / fact"
+        ],
+        [
+          "Present continuous",
+          "I am working right now.",
+          "Now / around now"
+        ],
+        [
+          "Future (will)",
+          "I'll help you now.",
+          "Decision / promise now"
+        ],
+        [
+          "Future (going to)",
+          "I'm going to call her tonight.",
+          "Plan / visible sign"
+        ],
+        [
+          "Future (present cont.)",
+          "I'm meeting her at 3 p.m.",
+          "Fixed arrangement"
+        ]
+      ],
+      "examples": [
+        "Yesterday I sent the form, and I am waiting for a reply now.",
+        "I was cooking when you called, so I'll call you back tonight.",
+        "I have lived here for three years, and I'm moving to a bigger flat next month."
+      ],
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "Every morning she ____ a cup of tea before work.",
+          "options": [
+            "drinks",
+            "is drinking",
+            "drank"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "'Every morning' is a habit → present simple: drinks.",
+            "fr": "« Every morning » est une habitude → présent simple : drinks.",
+            "rw": "'Every morning' ni umugenzo → present simple: drinks."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "Be quiet, please — the baby ____.",
+          "options": [
+            "sleeps",
+            "is sleeping",
+            "slept"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Happening right now → present continuous: is sleeping.",
+            "fr": "En cours maintenant → présent continu : is sleeping.",
+            "rw": "Biri kuba ubu → present continuous: is sleeping."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Last Monday we ____ (meet) the new supervisor.",
+          "answerText": "met",
+          "feedback": {
+            "en": "'Last Monday' is a finished past time → past simple: met.",
+            "fr": "« Last Monday » est terminé → past simple : met.",
+            "rw": "'Last Monday' yarangiye → past simple: met."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "I ____ (live) in Nairobi since 2021.",
+          "answerText": "have lived",
+          "feedback": {
+            "en": "Started in 2021 and continues now → present perfect: have lived.",
+            "fr": "Commencé en 2021 et continue maintenant → present perfect : have lived.",
+            "rw": "Byatangiye mu 2021 kandi biracyariho → present perfect: have lived."
+          },
+          "accept": [
+            "'ve lived",
+            "have been living"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I",
+            "was",
+            "reading",
+            "when",
+            "the",
+            "lights",
+            "went",
+            "out."
+          ],
+          "answerText": "I was reading when the lights went out.",
+          "feedback": {
+            "en": "Background action (was reading) + interrupting past action (went out).",
+            "fr": "Action en cours (was reading) + action courte (went out).",
+            "rw": "Igikorwa cyari kiri kuba (was reading) + igikorwa gito (went out)."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I'll",
+            "text",
+            "you",
+            "when",
+            "I",
+            "get",
+            "there."
+          ],
+          "answerText": "I'll text you when I get there.",
+          "feedback": {
+            "en": "Promise (I'll text) + present simple after 'when' (I get).",
+            "fr": "Promesse (I'll text) + présent simple après « when » (I get).",
+            "rw": "Isezerano (I'll text) + present simple nyuma ya 'when' (I get)."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the tense:",
+          "wrong": "I have arrived in Kenya two years ago.",
+          "answerText": "I arrived in Kenya two years ago.",
+          "feedback": {
+            "en": "'two years ago' is finished → past simple: arrived.",
+            "fr": "« two years ago » est terminé → past simple : arrived.",
+            "rw": "'two years ago' yarangiye → past simple: arrived."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the tense:",
+          "wrong": "She work at the clinic on Ngong Road.",
+          "answerText": "She works at the clinic on Ngong Road.",
+          "feedback": {
+            "en": "Present simple with 'she' needs -s: works.",
+            "fr": "Avec « she », le présent simple prend -s : works.",
+            "rw": "Kuri 'she', present simple ifata -s: works."
+          }
+        }
+      ],
+      "speak": [
+        "I work in town, and today I am meeting a client at noon.",
+        "I saw Grace yesterday, and I'll call her again tomorrow.",
+        "I have lived in Nairobi for five years."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences about your week: one about yesterday, one about today, and one about tomorrow."
+      }
+    },
+    {
+      "id": "g-prep-time",
+      "group": "prepositions",
+      "level": "A1–A2",
+      "title": "Time: at, on, in",
+      "canDo": "I can use at, on and in correctly for clock times, days, months and years",
+      "rule": {
+        "en": "Use at for clock times and night (at 8 o'clock, at night, at the weekend). Use on for days and dates (on Monday, on 5 March). Use in for months, years and parts of the day (in March, in 2026, in the morning).",
+        "fr": "Utilisez at pour l'heure, night et weekend (at 8 o'clock, at night, at the weekend). Utilisez on pour les jours et dates (on Monday, on 5 March). Utilisez in pour les mois, années et moments de la journée (in March, in 2026, in the morning).",
+        "rw": "Koresha at ku masaha na night (at 8 o'clock, at night, at the weekend). Koresha on ku minsi n'amatariki (on Monday, on 5 March). Koresha in ku mezi, imyaka n'ibice by'umunsi (in March, in 2026, in the morning)."
+      },
+      "table": [
+        [
+          "at (exact time / night / weekend)",
+          "at 8 o'clock, at noon, at night, at the weekend (US: on the weekend)"
+        ],
+        [
+          "on (day / date)",
+          "on Monday, on Friday morning, on 5 March"
+        ],
+        [
+          "in (month / year / part of day)",
+          "in March, in 2026, in the morning, in the afternoon"
+        ]
+      ],
+      "examples": [
+        "The clinic opens at 8 o'clock.",
+        "Our team meeting is on Monday morning.",
+        "My daughter's school term starts in January.",
+        "We usually visit friends at the weekend."
+      ],
+      "trap": {
+        "en": "French says 'le lundi' (no preposition) and 'à 8 heures'. In English, days need 'on' ('on Monday'), and 'night' uses 'at night' (not 'in the night' for general nights).",
+        "fr": "En français on dit « le lundi » sans préposition. En anglais, il faut « on Monday ». On dit aussi « in the morning » mais « at night ».",
+        "rw": "Mu Cyongereza iminsi isaba 'on' ('on Monday'), kandi nijoro muri rusange ni 'at night' (si 'in the night')."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "The interview is ____ Thursday at 10:30.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Days of the week take 'on': on Thursday.",
+            "fr": "Les jours de la semaine prennent « on » : on Thursday.",
+            "rw": "Iminsi y'icyumweru ifata 'on': on Thursday."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "I usually check my messages ____ the morning.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "Parts of the day (morning, afternoon, evening) take 'in': in the morning.",
+            "fr": "Les moments de la journée (morning, afternoon, evening) prennent « in ».",
+            "rw": "Ibice by'umunsi (morning, afternoon, evening) bifata 'in'."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Our rent is due ____ 5 March.",
+          "answerText": "on",
+          "feedback": {
+            "en": "Specific dates take 'on': on 5 March.",
+            "fr": "Les dates précises prennent « on » : on 5 March.",
+            "rw": "Amatariki afata 'on': on 5 March."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "It gets cool in Nairobi ____ night.",
+          "answerText": "at",
+          "feedback": {
+            "en": "General night takes 'at': at night.",
+            "fr": "On dit toujours « at night ».",
+            "rw": "Mu ijoro muri rusange ni 'at night'."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "The",
+            "train",
+            "leaves",
+            "at",
+            "seven",
+            "o'clock."
+          ],
+          "answerText": "The train leaves at seven o'clock.",
+          "feedback": {
+            "en": "Clock times take 'at': at seven o'clock.",
+            "fr": "L'heure prend « at » : at seven o'clock.",
+            "rw": "Amasaha afata 'at': at seven o'clock."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "We",
+            "moved",
+            "to",
+            "Kenya",
+            "in",
+            "2022."
+          ],
+          "answerText": "We moved to Kenya in 2022.",
+          "feedback": {
+            "en": "Years take 'in': in 2022.",
+            "fr": "Les années prennent « in » : in 2022.",
+            "rw": "Imyaka ifata 'in': in 2022."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the preposition:",
+          "wrong": "I'll see you in Friday afternoon.",
+          "answerText": "I'll see you on Friday afternoon.",
+          "feedback": {
+            "en": "When a day is named (Friday afternoon), use 'on': on Friday afternoon.",
+            "fr": "Dès qu'un jour est nommé (Friday afternoon), utilisez « on ».",
+            "rw": "Iyo umunsi uvuzwe (Friday afternoon), koresha 'on'."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the preposition:",
+          "wrong": "We are going to Nakuru in the weekend.",
+          "answerText": "We are going to Nakuru at the weekend.",
+          "feedback": {
+            "en": "In British English, say 'at the weekend' (Americans often say 'on the weekend').",
+            "fr": "En anglais britannique, on dit « at the weekend ».",
+            "rw": "Mu Cyongereza cyo mu Bwongereza bavuga 'at the weekend'."
+          }
+        }
+      ],
+      "speak": [
+        "The office opens at 8 o'clock.",
+        "I have an appointment on Tuesday morning.",
+        "We usually rest at the weekend."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences about your week using at, on, and in."
+      }
+    },
+    {
+      "id": "g-prep-place",
+      "group": "prepositions",
+      "level": "A2",
+      "title": "Place: at, in, on",
+      "canDo": "I can say where someone or something is using at, in and on",
+      "rule": {
+        "en": "Use at for a point or specific place (at the bus stop, at the bank). Use in for an enclosed space or a city/country (in the office, in Nairobi). Use on for a surface or a street/road (on the table, on Ngong Road).",
+        "fr": "Utilisez at pour un point précis (at the bus stop, at the bank). Utilisez in pour un lieu fermé, une ville ou un pays (in the office, in Nairobi). Utilisez on pour une surface ou une rue (on the table, on Ngong Road).",
+        "rw": "Koresha at ku hantu hihariye (at the bus stop, at the bank). Koresha in imbere y'ahantu, mu mujyi cyangwa mu gihugu (in the office, in Nairobi). Koresha on ku buso cyangwa ku muhanda (on the table, on Ngong Road)."
+      },
+      "table": [
+        [
+          "at (point / address / event)",
+          "at the bus stop, at the gate, at the bank, at the clinic"
+        ],
+        [
+          "in (inside / city / country)",
+          "in the bag, in the office, in Nairobi, in Kenya"
+        ],
+        [
+          "on (surface / road / floor)",
+          "on the desk, on the wall, on Ngong Road, on the second floor"
+        ]
+      ],
+      "examples": [
+        "I'm waiting for you at the bus stop.",
+        "She works in an office in Upper Hill.",
+        "Your receipt is on the kitchen table.",
+        "The pharmacy is on Kenyatta Avenue."
+      ],
+      "trap": {
+        "en": "French uses 'dans la rue' and 'sur la photo', while English says 'on Ngong Road' and 'in the photo'. For cities and countries, always use 'in': 'in Nairobi', 'in Rwanda' (never 'at Nairobi').",
+        "fr": "En français on dit « dans la rue » et « sur la photo », alors que l'anglais dit « on Ngong Road » et « in the photo ». Pour les villes et pays, utilisez toujours « in » : « in Nairobi ».",
+        "rw": "Mu mijyi n'ibihugu koresha 'in' buri gihe: 'in Nairobi', 'in Rwanda' (si 'at Nairobi'). Ku mihanda koresha 'on': 'on Ngong Road'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "The files are ____ my desk.",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": 2,
+          "feedback": {
+            "en": "A desk is a surface → on my desk.",
+            "fr": "Un bureau est une surface → on my desk.",
+            "rw": "Ameza ni ubuso → on my desk."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "My cousin lives ____ Kigali.",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Cities and countries take 'in': in Kigali.",
+            "fr": "Les villes et pays prennent « in » : in Kigali.",
+            "rw": "Imijyi n'ibihugu bifata 'in': in Kigali."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Meet me ____ the main gate at noon.",
+          "answerText": "at",
+          "feedback": {
+            "en": "A gate is a specific point → at the main gate.",
+            "fr": "La porte d'entrée est un point précis → at the main gate.",
+            "rw": "Irembo ni ahantu hihariye → at the main gate."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Our office is ____ the third floor.",
+          "answerText": "on",
+          "feedback": {
+            "en": "Floors of a building take 'on': on the third floor.",
+            "fr": "Les étages prennent « on » : on the third floor.",
+            "rw": "Amagorofa afata 'on': on the third floor."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "The",
+            "supermarket",
+            "is",
+            "on",
+            "Ngong",
+            "Road."
+          ],
+          "answerText": "The supermarket is on Ngong Road.",
+          "feedback": {
+            "en": "Roads and streets take 'on': on Ngong Road.",
+            "fr": "Les rues et routes prennent « on » : on Ngong Road.",
+            "rw": "Imihanda ifata 'on': on Ngong Road."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "She",
+            "left",
+            "her",
+            "umbrella",
+            "in",
+            "the",
+            "car."
+          ],
+          "answerText": "She left her umbrella in the car.",
+          "feedback": {
+            "en": "Inside a car → in the car.",
+            "fr": "À l'intérieur d'une voiture → in the car.",
+            "rw": "Imbere mu modoka → in the car."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the city preposition:",
+          "wrong": "I work at Nairobi.",
+          "answerText": "I work in Nairobi.",
+          "feedback": {
+            "en": "Cities always take 'in': in Nairobi.",
+            "fr": "Les villes prennent toujours « in » : in Nairobi.",
+            "rw": "Imijyi ifata 'in' buri gihe: in Nairobi."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the preposition:",
+          "wrong": "There is a notice in the wall.",
+          "answerText": "There is a notice on the wall.",
+          "feedback": {
+            "en": "A wall is a surface → on the wall.",
+            "fr": "Un mur est une surface → on the wall.",
+            "rw": "Urukuta ni ubuso → on the wall."
+          }
+        }
+      ],
+      "speak": [
+        "I'm waiting at the bus stop.",
+        "The office is on the second floor.",
+        "She lives in Nairobi."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Describe where three things or places are right now using at, in, and on."
+      }
+    },
+    {
+      "id": "g-prep-movement",
+      "group": "prepositions",
+      "level": "A2",
+      "title": "Movement: to, from, into, on, go home",
+      "canDo": "I can talk about going to places and getting in or on vehicles",
+      "rule": {
+        "en": "Use go/come/walk to + destination (go to work), and from + starting place (come from Kigali). Never put 'to' before home: say go home. Use get into/out of a car or taxi, and get on/off a bus, matatu or train.",
+        "fr": "Utilisez to pour la destination (go to work) et from pour l'origine (come from Kigali). Jamais de « to » devant home : go home. On dit get into/out of une voiture, mais get on/off un bus ou matatu.",
+        "rw": "Koresha to werekeza ahantu (go to work), na from uvuye ahantu (come from Kigali). Ntushyire 'to' mbere ya home: vuga go home. Koresha get into/out of ku modoka nto, na get on/off kuri bisi cyangwa matatu."
+      },
+      "table": [
+        [
+          "go to + place",
+          "go to work, go to school, go to the bank"
+        ],
+        [
+          "go home (no to!)",
+          "I'm going home now. / She got home at 7."
+        ],
+        [
+          "car / taxi",
+          "get into / get out of the car"
+        ],
+        [
+          "bus / matatu / train / plane",
+          "get on / get off the matatu"
+        ]
+      ],
+      "examples": [
+        "I go to work by matatu every morning.",
+        "She comes from Kigali and lives in Nairobi now.",
+        "Get off the bus at the next stage.",
+        "I'm tired — I'm going home now."
+      ],
+      "trap": {
+        "en": "Learners often say 'go to home' or 'arrive to Nairobi'. Say 'go home' (no 'to'), and 'arrive in Nairobi' / 'arrive at the office'.",
+        "fr": "Ne dites pas « go to home » ni « arrive to Nairobi ». Dites « go home » (sans to) et « arrive in Nairobi » / « arrive at the office ».",
+        "rw": "Ntuvuge 'go to home' cyangwa 'arrive to Nairobi'. Vuga 'go home' (nta 'to'), na 'arrive in Nairobi' / 'arrive at the office'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "It's 6 p.m. Let's go ____.",
+          "options": [
+            "to home",
+            "home",
+            "at home"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "With movement verbs (go, come, get, walk), 'home' has no preposition: go home.",
+            "fr": "Avec les verbes de mouvement, « home » n'a pas de préposition : go home.",
+            "rw": "Hamwe n'inshinga zo kugenda, 'home' ntitwara ijambo ribanziriza: go home."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "We got ____ the matatu near the market.",
+          "options": [
+            "into",
+            "on",
+            "to"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "For buses, matatus, trains and planes, use 'get on / get off'.",
+            "fr": "Pour un bus, un matatu ou un train, utilisez « get on / get off ».",
+            "rw": "Kuri bisi, matatu cyangwa gari ya moshi, koresha 'get on / get off'."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "She walked ____ the pharmacy to buy medicine.",
+          "answerText": "to",
+          "feedback": {
+            "en": "Movement towards a destination uses 'to'.",
+            "fr": "Le mouvement vers une destination utilise « to ».",
+            "rw": "Kwerekeza ahantu bikoresha 'to'."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "He got ____ of the taxi and paid the driver.",
+          "answerText": "out",
+          "feedback": {
+            "en": "For a car or taxi, use 'get into' and 'get out of'.",
+            "fr": "Pour une voiture ou un taxi, utilisez « get into / get out of ».",
+            "rw": "Ku modoka nto cyangwa tagisi, koresha 'get into / get out of'."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "What",
+            "time",
+            "did",
+            "you",
+            "get",
+            "home?"
+          ],
+          "answerText": "What time did you get home?",
+          "feedback": {
+            "en": "'get home' (arrive home) takes no 'to'.",
+            "fr": "« get home » ne prend pas « to ».",
+            "rw": "'get home' ntitwara 'to'."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "This",
+            "bus",
+            "goes",
+            "from",
+            "Westlands",
+            "to",
+            "town."
+          ],
+          "answerText": "This bus goes from Westlands to town.",
+          "feedback": {
+            "en": "from [start] to [destination].",
+            "fr": "from [départ] to [destination].",
+            "rw": "from [aho bitangirira] to [aho bigana]."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the extra word:",
+          "wrong": "I am going to home after this meeting.",
+          "answerText": "I am going home after this meeting.",
+          "feedback": {
+            "en": "Never put 'to' before 'home' with go/come/get.",
+            "fr": "Ne mettez jamais « to » devant « home » avec go/come/get.",
+            "rw": "Ntugashyire 'to' mbere ya 'home' hamwe na go/come/get."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the preposition:",
+          "wrong": "Please get out the bus at the roundabout.",
+          "answerText": "Please get off the bus at the roundabout.",
+          "feedback": {
+            "en": "For a bus, use 'get off' (not 'get out').",
+            "fr": "Pour un bus, utilisez « get off ».",
+            "rw": "Kuri bisi, koresha 'get off'."
+          }
+        }
+      ],
+      "speak": [
+        "I'm going home after work.",
+        "Get off the matatu at the next stage.",
+        "She comes from Kigali."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences about how you travel to work or town and back home."
+      }
+    },
+    {
+      "id": "g-prep-of",
+      "group": "prepositions",
+      "level": "A2",
+      "title": "of vs 's (belonging and parts)",
+      "canDo": "I can show belonging and parts of things using of and 's",
+      "rule": {
+        "en": "Use 's for people and animals (Grace's phone, my sister's shop). Use of for things, parts, and amounts (the name of the company, a cup of tea, most of the time).",
+        "fr": "Utilisez 's pour les personnes (Grace's phone, my sister's shop). Utilisez of pour les choses, les parties et les quantités (the name of the company, a cup of tea, most of the time).",
+        "rw": "Koresha 's ku bantu n'inyamaswa (Grace's phone, my sister's shop). Koresha of ku bintu, ibice n'ingano (the name of the company, a cup of tea, most of the time)."
+      },
+      "table": [
+        [
+          "Person + 's + thing",
+          "Grace's phone, the manager's office"
+        ],
+        [
+          "Plural -s + '",
+          "my parents' house, the children's school"
+        ],
+        [
+          "Thing / part / amount + of",
+          "the end of the month, a bottle of water, some of the staff"
+        ]
+      ],
+      "examples": [
+        "Grace's phone is on the desk.",
+        "What is the name of the company?",
+        "I'd like a cup of hot tea, please.",
+        "Most of the time I take the morning bus."
+      ],
+      "trap": {
+        "en": "French uses 'de' for people too ('le téléphone de Grace'). In English, don't say 'the phone of Grace' — say 'Grace's phone'.",
+        "fr": "En français on dit « le téléphone de Grace ». En anglais, ne dites pas « the phone of Grace » : utilisez toujours 's pour une personne : « Grace's phone ».",
+        "rw": "Mu Gifaransa bavuga 'le téléphone de Grace'. Mu Cyongereza ntuvuge 'the phone of Grace' — vuga 'Grace's phone'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "That is ____.",
+          "options": [
+            "the bag of Grace",
+            "Grace's bag",
+            "Graces bag"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "For people, use 's: Grace's bag.",
+            "fr": "Pour une personne, utilisez 's : Grace's bag.",
+            "rw": "Ku muntu, koresha 's: Grace's bag."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "Can I have a glass ____ water, please?",
+          "options": [
+            "of",
+            "'s",
+            "for"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "Amounts and containers use 'of': a glass of water.",
+            "fr": "Les quantités et récipients utilisent « of » : a glass of water.",
+            "rw": "Ingano n'ibikoresho bifata 'of': a glass of water."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "What is the name ____ that clinic?",
+          "answerText": "of",
+          "feedback": {
+            "en": "For things/places, use 'of': the name of that clinic.",
+            "fr": "Pour les choses et lieux, utilisez « of » : the name of that clinic.",
+            "rw": "Ku bintu n'ahantu, koresha 'of': the name of that clinic."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "My ____ (brother) car is outside.",
+          "answerText": "brother's",
+          "feedback": {
+            "en": "One brother + 's → brother's car.",
+            "fr": "Un frère + 's → brother's car.",
+            "rw": "Umuvandimwe umwe + 's → brother's car."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "At",
+            "the",
+            "end",
+            "of",
+            "the",
+            "day,",
+            "we",
+            "rest."
+          ],
+          "answerText": "At the end of the day, we rest.",
+          "feedback": {
+            "en": "Parts of time use 'of': the end of the day.",
+            "fr": "On utilise « of » pour les parties : the end of the day.",
+            "rw": "Ibice by'igihe bifata 'of': the end of the day."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "The",
+            "children's",
+            "uniforms",
+            "are",
+            "clean."
+          ],
+          "answerText": "The children's uniforms are clean.",
+          "feedback": {
+            "en": "Irregular plural without -s (children) takes 's: children's.",
+            "fr": "Pluriel sans -s (children) prend 's : children's.",
+            "rw": "Ubwinshi budafite -s (children) bufata 's: children's."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the French-style phrase:",
+          "wrong": "I borrowed the laptop of my colleague.",
+          "answerText": "I borrowed my colleague's laptop.",
+          "feedback": {
+            "en": "For a person (my colleague), use 's: my colleague's laptop.",
+            "fr": "Pour une personne (my colleague), utilisez 's : my colleague's laptop.",
+            "rw": "Ku muntu (my colleague), koresha 's: my colleague's laptop."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the missing 'of':",
+          "wrong": "I need two kilos sugar and a packet tea.",
+          "answerText": "I need two kilos of sugar and a packet of tea.",
+          "feedback": {
+            "en": "Weights and packets need 'of': two kilos of sugar, a packet of tea.",
+            "fr": "Les quantités demandent « of » : two kilos of sugar, a packet of tea.",
+            "rw": "Ibipimo bikenera 'of': two kilos of sugar, a packet of tea."
+          }
+        }
+      ],
+      "speak": [
+        "Grace's phone is on the table.",
+        "What is the name of the company?",
+        "I'd like a cup of tea, please."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write two sentences with 's (about people) and two with of (about parts or amounts)."
+      }
+    },
+    {
+      "id": "g-prep-to-for",
+      "group": "prepositions",
+      "level": "A2",
+      "title": "to and for (purpose and nouns)",
+      "canDo": "I can use to + verb for purpose and for + noun or time length",
+      "rule": {
+        "en": "Use to + verb to say why you do something (I went to the shop to buy bread). Use for + noun (a gift for my son, for lunch) and for + length of time (for two hours). Never use 'for' before a verb to show purpose.",
+        "fr": "Utilisez to + verbe pour le but (I went to the shop to buy bread). Utilisez for + nom (for my son, for lunch) et for + durée (for two hours). N'utilisez jamais « for » devant un verbe pour le but.",
+        "rw": "Koresha to + inshinga uvuga impamvu (I went to the shop to buy bread). Koresha for + izina (for my son, for lunch) na for + uburebure bw'igihe (for two hours). Ntugakoreshe 'for' mbere y'inshinga uvuga impamvu."
+      },
+      "table": [
+        [
+          "to + verb (why?)",
+          "I went to the bank to pay school fees."
+        ],
+        [
+          "for + noun (who / what?)",
+          "This receipt is for the accountant."
+        ],
+        [
+          "for + length of time",
+          "We waited for twenty minutes."
+        ]
+      ],
+      "examples": [
+        "I went to the shop to buy bread.",
+        "I brought these mangoes for my neighbour.",
+        "What would you like for lunch?",
+        "She studied English for two years."
+      ],
+      "trap": {
+        "en": "French says 'pour acheter' ('for' + infinitive). In English, never say 'for buy' or 'for to buy' — always say 'to buy'.",
+        "fr": "En français on dit « pour acheter ». En anglais, ne dites jamais « for buy » ni « for to buy » : dites toujours « to buy ».",
+        "rw": "Mu Gifaransa bavuga 'pour acheter'. Mu Cyongereza ntuvuge 'for buy' cyangwa 'for to buy' — vuga buri gihe 'to buy'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "I called the clinic ____ an appointment.",
+          "options": [
+            "for book",
+            "to book",
+            "for to book"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Purpose + verb uses 'to': to book.",
+            "fr": "Le but + verbe utilise « to » : to book.",
+            "rw": "Impamvu + inshinga ikoresha 'to': to book."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "This parcel is ____ the director.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Before a noun/person receiving something, use 'for': for the director.",
+            "fr": "Devant une personne ou un nom, utilisez « for » : for the director.",
+            "rw": "Mbere y'umuntu cyangwa izina, koresha 'for': for the director."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "We stopped at the market ____ buy fresh tomatoes.",
+          "answerText": "to",
+          "feedback": {
+            "en": "Purpose + verb (buy) → to buy.",
+            "fr": "But + verbe (buy) → to buy.",
+            "rw": "Impamvu + inshinga (buy) → to buy."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Thank you ____ your help today.",
+          "answerText": "for",
+          "feedback": {
+            "en": "Thank someone for + noun → for your help.",
+            "fr": "Thank someone for + nom → for your help.",
+            "rw": "Gushimira umuntu + izina bikoresha 'for': for your help."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I",
+            "need",
+            "a",
+            "pen",
+            "to",
+            "sign",
+            "this",
+            "form."
+          ],
+          "answerText": "I need a pen to sign this form.",
+          "feedback": {
+            "en": "to + base verb (to sign) shows purpose.",
+            "fr": "to + verbe (to sign) indique le but.",
+            "rw": "to + inshinga (to sign) yerekana impamvu."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "We",
+            "have",
+            "time",
+            "for",
+            "a",
+            "quick",
+            "tea."
+          ],
+          "answerText": "We have time for a quick tea.",
+          "feedback": {
+            "en": "for + noun (a quick tea).",
+            "fr": "for + nom (a quick tea).",
+            "rw": "for + izina (a quick tea)."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the French-style purpose:",
+          "wrong": "She went to town for buy a new charger.",
+          "answerText": "She went to town to buy a new charger.",
+          "feedback": {
+            "en": "Never use 'for' + verb for purpose; use 'to buy'.",
+            "fr": "N'utilisez jamais « for » + verbe pour le but ; utilisez « to buy ».",
+            "rw": "Ntugakoreshe 'for' + inshinga ku mpamvu; koresha 'to buy'."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the mistake:",
+          "wrong": "I came early for to finish the report.",
+          "answerText": "I came early to finish the report.",
+          "feedback": {
+            "en": "Say 'to finish', never 'for to finish'.",
+            "fr": "Dites « to finish », jamais « for to finish ».",
+            "rw": "Vuga 'to finish', ntuvuge 'for to finish'."
+          }
+        }
+      ],
+      "speak": [
+        "I went to the shop to buy bread.",
+        "This envelope is for the accountant.",
+        "I'm calling to confirm my appointment."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write two sentences saying why you went somewhere (to + verb), and two using for + noun."
+      }
+    },
+    {
+      "id": "g-prep-verb-pairs",
+      "group": "prepositions",
+      "level": "A2–B1",
+      "title": "Verbs with or without a small word",
+      "canDo": "I can use common verb + preposition pairs and avoid extra prepositions",
+      "rule": {
+        "en": "Some English verbs always need a small word: listen to, wait for, look for, depend on, pay for, arrive at/in, good at, interested in, married to. Other verbs take NO small word: call me, discuss the plan, enter the room, ask him, tell her.",
+        "fr": "Certains verbes exigent une préposition : listen to, wait for, look for, depend on, pay for, arrive at/in, good at, interested in, married to. D'autres n'en prennent AUCUNE : call me, discuss the plan, enter the room, ask him, tell her.",
+        "rw": "Inshinga zimwe zisaba akajambo gato: listen to, wait for, look for, depend on, pay for, arrive at/in, good at, interested in, married to. Izindi NTIZIGAFATA: call me, discuss the plan, enter the room, ask him, tell her."
+      },
+      "table": [
+        [
+          "Needs a small word",
+          "listen to, wait for, look for, depend on, pay for, arrive at/in, good at, interested in, married to"
+        ],
+        [
+          "NO small word",
+          "call someone, discuss something, enter a room, ask someone, tell someone"
+        ]
+      ],
+      "examples": [
+        "I'm waiting for the bus and listening to the radio.",
+        "She is very good at numbers and interested in finance.",
+        "Let's discuss the plan before we enter the room.",
+        "Please call me when you arrive at the office."
+      ],
+      "trap": {
+        "en": "French says 'écouter la radio', 'attendre le bus', 'chercher', 'payer le repas' (no preposition) — in English you MUST add to/for: 'listen to', 'wait for', 'look for', 'pay for'. Conversely, French says 'téléphoner à', 'discuter de', 'entrer dans', 'demander à' — in English use NO preposition: 'call him', 'discuss the plan', 'enter the room', 'ask her'.",
+        "fr": "Le français omet la préposition là où l'anglais l'exige (listen to, wait for, look for, pay for), et l'ajoute là où l'anglais l'interdit : « call him » (pas call to him), « discuss the plan » (pas discuss about), « enter the room » (pas enter in), « ask her » (pas ask to her).",
+        "rw": "Icyongereza gisaba akajambo kuri 'listen to, wait for, look for, pay for', ariko ntikigafata kuri 'call him, discuss the plan, enter the room, ask her'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "I'm looking ____ my glasses. Have you seen them?",
+          "options": [
+            "at",
+            "for",
+            "to"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'look for' means try to find (French: chercher).",
+            "fr": "« look for » signifie chercher.",
+            "rw": "'look for' bisobanura gushaka."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "We need to ____ before Friday.",
+          "options": [
+            "discuss about the budget",
+            "discuss the budget",
+            "discuss of the budget"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'discuss' takes NO preposition: discuss the budget.",
+            "fr": "« discuss » ne prend aucune préposition : discuss the budget.",
+            "rw": "'discuss' ntifata akajambo: discuss the budget."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "It depends ____ the traffic on Mombasa Road.",
+          "answerText": "on",
+          "feedback": {
+            "en": "'depend' takes 'on': depend on.",
+            "fr": "« depend » prend « on » : depend on.",
+            "rw": "'depend' ifata 'on': depend on."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "She is married ____ a teacher.",
+          "answerText": "to",
+          "feedback": {
+            "en": "'married' takes 'to': married to (not 'with').",
+            "fr": "On dit « married to » (et non « married with »).",
+            "rw": "Bavuga 'married to' (si 'with')."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "Please",
+            "listen",
+            "to",
+            "the",
+            "instructions."
+          ],
+          "answerText": "Please listen to the instructions.",
+          "feedback": {
+            "en": "'listen' always takes 'to' before what you hear.",
+            "fr": "« listen » prend toujours « to ».",
+            "rw": "'listen' ifata 'to' buri gihe."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "Who",
+            "will",
+            "pay",
+            "for",
+            "the",
+            "lunch?"
+          ],
+          "answerText": "Who will pay for the lunch?",
+          "feedback": {
+            "en": "When you buy something, say 'pay for' + the thing.",
+            "fr": "On dit « pay for » + ce qu'on achète.",
+            "rw": "Bavuga 'pay for' + icyo ugura."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the extra preposition:",
+          "wrong": "I will call to you as soon as I arrive.",
+          "answerText": "I will call you as soon as I arrive.",
+          "feedback": {
+            "en": "'call' takes no preposition: call you.",
+            "fr": "« call » ne prend pas de préposition : call you.",
+            "rw": "'call' ntifata akajambo: call you."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the missing preposition:",
+          "wrong": "We waited the matatu for twenty minutes.",
+          "answerText": "We waited for the matatu for twenty minutes.",
+          "feedback": {
+            "en": "'wait' needs 'for' before the thing you wait for.",
+            "fr": "« wait » exige « for » devant ce qu'on attend.",
+            "rw": "'wait' ikenera 'for' mbere y'icyo utegereje."
+          }
+        }
+      ],
+      "speak": [
+        "I'm waiting for the bus and listening to the radio.",
+        "Let's discuss the plan before we enter the room.",
+        "Please call me when you arrive at the office."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write four sentences using: wait for, listen to, discuss (no small word), and call (no small word)."
+      }
+    },
+    {
+      "id": "g-prep-phrases",
+      "group": "prepositions",
+      "level": "A2",
+      "title": "Transport and short fixed phrases",
+      "canDo": "I can use common fixed phrases for transport, language and places",
+      "rule": {
+        "en": "Use by + transport without 'the/a' (by bus, by car, by train), but on foot for walking. Say in English / in French (no 'the'). Say at home, at work, at school, and in hospital (British) without 'the'.",
+        "fr": "Utilisez by + transport sans article (by bus, by car), mais on foot à pied. Dites in English / in French (sans « the »). Dites at home, at work, at school, et in hospital (anglais britannique) sans « the ».",
+        "rw": "Koresha by + uburyo bwo kugenda nta 'the/a' (by bus, by car), ariko uvuge on foot. Vuga in English / in French. Vuga at home, at work, at school, na in hospital nta 'the'."
+      },
+      "table": [
+        [
+          "Transport",
+          "by bus, by matatu, by car, by plane, on foot"
+        ],
+        [
+          "Languages",
+          "in English, in French, in Kinyarwanda"
+        ],
+        [
+          "Places (no 'the')",
+          "at home, at work, at school, in hospital (US: in the hospital)"
+        ]
+      ],
+      "examples": [
+        "I go to town by bus, and then I walk on foot.",
+        "Please write the email in English.",
+        "She is at work until 5 p.m.",
+        "My uncle is in hospital, so we are visiting him today."
+      ],
+      "trap": {
+        "en": "Don't say 'by foot' (say 'on foot') or 'with bus' (say 'by bus'). Also don't say 'in the English' — just 'in English'.",
+        "fr": "Ne dites pas « by foot » (dites « on foot ») ni « with bus » (dites « by bus »). Dites aussi « in English » sans « the ».",
+        "rw": "Ntuvuge 'by foot' (vuga 'on foot') cyangwa 'with bus' (vuga 'by bus'). Vuga 'in English' nta 'the'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "The clinic is near here, so we can go ____.",
+          "options": [
+            "by foot",
+            "on foot",
+            "with foot"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Walking is always 'on foot'.",
+            "fr": "À pied se dit toujours « on foot ».",
+            "rw": "Kugenda n'amaguru ni 'on foot'."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "She travels to Mombasa ____ train.",
+          "options": [
+            "by",
+            "with",
+            "on"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "General transport uses 'by' without an article: by train.",
+            "fr": "Le moyen de transport général utilise « by » : by train.",
+            "rw": "Uburyo bwo kugenda bukoresha 'by': by train."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Could you explain that ____ English, please?",
+          "answerText": "in",
+          "feedback": {
+            "en": "Languages use 'in': in English.",
+            "fr": "Les langues utilisent « in » : in English.",
+            "rw": "Indimi zikoresha 'in': in English."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "I left my charger ____ home this morning.",
+          "answerText": "at",
+          "feedback": {
+            "en": "Being inside/at your house is 'at home'.",
+            "fr": "Être chez soi se dit « at home ».",
+            "rw": "Kuba mu rugo ni 'at home'."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "He",
+            "is",
+            "still",
+            "at",
+            "work",
+            "right",
+            "now."
+          ],
+          "answerText": "He is still at work right now.",
+          "feedback": {
+            "en": "'at work' takes no 'the'.",
+            "fr": "« at work » ne prend pas « the ».",
+            "rw": "'at work' ntitwara 'the'."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I",
+            "usually",
+            "come",
+            "to",
+            "town",
+            "by",
+            "matatu."
+          ],
+          "answerText": "I usually come to town by matatu.",
+          "feedback": {
+            "en": "by + transport (no 'a' or 'the').",
+            "fr": "by + transport (sans article).",
+            "rw": "by + uburyo bwo kugenda (nta 'a' cyangwa 'the')."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the phrase:",
+          "wrong": "We went to the market by foot.",
+          "answerText": "We went to the market on foot.",
+          "feedback": {
+            "en": "Always say 'on foot', never 'by foot'.",
+            "fr": "Dites toujours « on foot », jamais « by foot ».",
+            "rw": "Vuga buri gihe 'on foot', si 'by foot'."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the phrase:",
+          "wrong": "She goes to the office with bus.",
+          "answerText": "She goes to the office by bus.",
+          "feedback": {
+            "en": "Say 'by bus' (no 'with').",
+            "fr": "Dites « by bus » (sans « with »).",
+            "rw": "Vuga 'by bus' (si 'with bus')."
+          }
+        }
+      ],
+      "speak": [
+        "I go to work by bus and walk the last part on foot.",
+        "Please write the message in English.",
+        "She is at home today."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences using by..., on foot, in English, or at home/at work."
+      }
+    },
+    {
+      "id": "g-articles",
+      "group": "articles",
+      "level": "A1–A2",
+      "title": "a / an / the / nothing",
+      "canDo": "I can choose a, an, the or no article for singular and general nouns",
+      "rule": {
+        "en": "Use a/an for one thing mentioned for the first time (a job, an hour — an before a vowel sound). Use the when both speaker and listener know which one (the bus we missed). Use NO article for general ideas and plural/uncountable things in general (Life is hard, I like tea).",
+        "fr": "Utilisez a/an pour une chose mentionnée pour la première fois (a job, an hour). Utilisez the quand on sait de quoi on parle. N'utilisez AUCUN article pour les idées générales et les noms pluriels/indénombrables en général (Life is hard, I like tea).",
+        "rw": "Koresha a/an ku kintu kimwe kivuzwe bwa mbere (a job, an hour). Koresha the iyo mwese muzi icyo muvuga. NTUKORESHE akajambo ku bitekerezo rusange (Life is hard, I like tea)."
+      },
+      "table": [
+        [
+          "a + consonant sound",
+          "a bank, a university (sounds like 'you')"
+        ],
+        [
+          "an + vowel sound",
+          "an office, an email, an hour (silent 'h')"
+        ],
+        [
+          "the (already known / only one)",
+          "Close the door. / The sun is hot."
+        ],
+        [
+          "no article (general idea)",
+          "Life is hard. / Children need sleep. / I like tea."
+        ]
+      ],
+      "examples": [
+        "She is a nurse and works in an office on Tuesdays.",
+        "I bought a new phone; the phone has a good battery.",
+        "Life in Nairobi is busy, and children need good sleep.",
+        "I'll be back in an hour."
+      ],
+      "trap": {
+        "en": "French puts 'le / la / les' before general ideas ('La vie est dure', 'J'aime le thé'). In English, drop 'the': 'Life is hard', 'I like tea'. Kinyarwanda has no articles, so remember 'a' before single jobs: 'She is a nurse' (not 'She is nurse').",
+        "fr": "Le français met un article devant les généralités (« La vie est dure », « J'aime le thé »). En anglais, supprimez « the » : « Life is hard », « I like tea ». Par contre, mettez « a/an » devant les métiers : « She is a nurse ».",
+        "rw": "Mu Gifaransa bavuga 'La vie est dure', ariko mu Cyongereza ni 'Life is hard' (nta 'the'). Kandi imirimo y'umuntu umwe ikenera 'a/an': 'She is a nurse' (si 'She is nurse')."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "My sister is ____ accountant.",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'accountant' starts with a vowel sound → an accountant.",
+            "fr": "« accountant » commence par un son voyelle → an accountant.",
+            "rw": "'accountant' itangizwa n'inyajwi → an accountant."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "____ is important for everyone.",
+          "options": [
+            "The health",
+            "Health",
+            "A health"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "General ideas take no article: Health is important.",
+            "fr": "Les idées générales ne prennent pas d'article : Health is important.",
+            "rw": "Ibitekerezo rusange ntibifata akajambo: Health is important."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Please wait ____ hour before you call again.",
+          "answerText": "an",
+          "feedback": {
+            "en": "'hour' starts with a silent 'h' (vowel sound) → an hour.",
+            "fr": "« hour » a un h muet (son voyelle) → an hour.",
+            "rw": "'hour' itangizwa n'ijwi ry'inyajwi ('h' ntivugwa) → an hour."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "I saw a matatu and a taxi; ____ taxi was faster.",
+          "answerText": "the",
+          "feedback": {
+            "en": "Second mention (we now know which taxi) → the taxi.",
+            "fr": "Deuxième mention (on sait quel taxi) → the taxi.",
+            "rw": "Bwa kabiri (turazi iyo tagisi) → the taxi."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "Children",
+            "need",
+            "time",
+            "to",
+            "play."
+          ],
+          "answerText": "Children need time to play.",
+          "feedback": {
+            "en": "Plural nouns in general take no article: Children.",
+            "fr": "Les noms pluriels en général n'ont pas d'article : Children.",
+            "rw": "Amazina mu bwinshi muri rusange nta kajambo afata: Children."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "Could",
+            "you",
+            "open",
+            "the",
+            "window,",
+            "please?"
+          ],
+          "answerText": "Could you open the window, please?",
+          "feedback": {
+            "en": "Both people know which window → the window.",
+            "fr": "On sait de quelle fenêtre il s'agit → the window.",
+            "rw": "Mwese murazi idirishya rivugwa → the window."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the French-style article:",
+          "wrong": "The life in the city is expensive.",
+          "answerText": "Life in the city is expensive.",
+          "feedback": {
+            "en": "General ideas ('life') take no article: Life in the city.",
+            "fr": "Les idées générales (« life ») ne prennent pas d'article.",
+            "rw": "Ibitekerezo rusange ('life') ntibifata 'the': Life in the city."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the missing article:",
+          "wrong": "Her brother is engineer in Mombasa.",
+          "answerText": "Her brother is an engineer in Mombasa.",
+          "feedback": {
+            "en": "Singular jobs always need a/an: an engineer.",
+            "fr": "Les métiers au singulier prennent toujours a/an : an engineer.",
+            "rw": "Imirimo y'umuntu umwe ikenera a/an: an engineer."
+          }
+        }
+      ],
+      "speak": [
+        "She is a nurse at a clinic in Nairobi.",
+        "I'll be ready in an hour.",
+        "Life is busy, and I like tea in the morning."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences: one with a/an, one with the, and one general statement with no article."
+      }
+    },
+    {
+      "id": "g-countable-uncountable",
+      "group": "articles",
+      "level": "A2",
+      "title": "Countable and uncountable nouns",
+      "canDo": "I can use information, advice, money and much/many/a little/a few correctly",
+      "rule": {
+        "en": "Some English nouns cannot be counted and have NO plural -s: information, advice, news, money, furniture, luggage, homework, work. Use a singular verb with them, and use some/any/much/a little (not many or a few).",
+        "fr": "Certains noms anglais sont indénombrables et ne prennent JAMAIS de -s : information, advice, news, money, furniture, luggage, homework, work. Ils prennent un verbe au singulier et some/any/much/a little (jamais many ni a few).",
+        "rw": "Amazina amwe ntabarika kandi NTAGIRA -s y'ubwinshi: information, advice, news, money, furniture, luggage, homework, work. Akoresha inshinga y'ubumwe, hamwe na some/any/much/a little (si many cyangwa a few)."
+      },
+      "table": [
+        [
+          "Uncountable (no -s, singular verb)",
+          "information, advice, news, money, furniture, luggage, homework"
+        ],
+        [
+          "With uncountable nouns",
+          "some advice, a piece of advice, much time, a little money"
+        ],
+        [
+          "With countable plural nouns",
+          "many emails, a few questions, two bags"
+        ]
+      ],
+      "examples": [
+        "She gave me some very good advice.",
+        "Do you have any information about the bus times?",
+        "We don't have much time before the meeting.",
+        "I have a few questions about the contract."
+      ],
+      "trap": {
+        "en": "French says 'des informations' and 'des conseils' (plural). In English, NEVER add -s to information, advice, news, furniture, or luggage — say 'some information', 'some advice', 'a piece of advice'.",
+        "fr": "En français on dit « des informations » et « des conseils ». En anglais, jamais de -s à information, advice, news, furniture, luggage : dites « some information », « some advice », « a piece of advice ».",
+        "rw": "Mu Gifaransa bavuga 'des informations, des conseils'. Mu Cyongereza NTUKONGEREHO -s kuri information, advice, news, furniture, luggage — vuga 'some information, some advice'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "The manager gave us ____ about the new system.",
+          "options": [
+            "some informations",
+            "some information",
+            "an information"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'information' is uncountable: no -s and no 'an'. Use 'some information'.",
+            "fr": "« information » est indénombrable : pas de -s ni de « an ».",
+            "rw": "'information' ntibarika: nta -s kandi nta 'an'. Koresha 'some information'."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "How ____ emails did you receive today?",
+          "options": [
+            "much",
+            "many",
+            "a little"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'emails' is countable plural → How many emails.",
+            "fr": "« emails » est dénombrable pluriel → How many emails.",
+            "rw": "'emails' irabarika mu bwinshi → How many emails."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Can you give me a ____ of advice?",
+          "answerText": "piece",
+          "feedback": {
+            "en": "To count advice or information, use 'a piece of advice / information'.",
+            "fr": "Pour compter advice ou information, dites « a piece of advice ».",
+            "rw": "Kugira ngo ubare advice cyangwa information, vuga 'a piece of advice'."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "I only have a ____ (few / little) money left until Friday.",
+          "answerText": "little",
+          "feedback": {
+            "en": "'money' is uncountable → a little money.",
+            "fr": "« money » est indénombrable → a little money.",
+            "rw": "'money' ntibarika → a little money."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "The",
+            "news",
+            "is",
+            "very",
+            "good",
+            "today."
+          ],
+          "answerText": "The news is very good today.",
+          "feedback": {
+            "en": "'news' is uncountable, so it takes a singular verb (is).",
+            "fr": "« news » est indénombrable et prend un verbe singulier (is).",
+            "rw": "'news' ntibarika, rero ifata inshinga y'ubumwe (is)."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "We",
+            "need",
+            "to",
+            "buy",
+            "some",
+            "new",
+            "furniture."
+          ],
+          "answerText": "We need to buy some new furniture.",
+          "feedback": {
+            "en": "'furniture' is uncountable (no -s).",
+            "fr": "« furniture » est indénombrable (sans -s).",
+            "rw": "'furniture' ntibarika (nta -s)."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the plural:",
+          "wrong": "Thank you for the good advices.",
+          "answerText": "Thank you for the good advice.",
+          "feedback": {
+            "en": "'advice' has no plural -s.",
+            "fr": "« advice » ne prend jamais de -s.",
+            "rw": "'advice' ntiyigera igira -s."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the plural:",
+          "wrong": "How many luggages are you carrying?",
+          "answerText": "How much luggage are you carrying?",
+          "feedback": {
+            "en": "'luggage' is uncountable → How much luggage (no -s).",
+            "fr": "« luggage » est indénombrable → How much luggage (sans -s).",
+            "rw": "'luggage' ntibarika → How much luggage (nta -s)."
+          },
+          "accept": [
+            "How many bags are you carrying?"
+          ]
+        }
+      ],
+      "speak": [
+        "She gave me some very useful advice.",
+        "Do you have any information about the schedule?",
+        "I only have a few questions."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three sentences using some advice / information, much / many, or a little / a few."
+      }
+    },
+    {
+      "id": "g-questions",
+      "group": "sentences",
+      "level": "A1–A2",
+      "title": "Questions: word order and do / does / did",
+      "canDo": "I can ask clear questions with be and with do, does, did",
+      "rule": {
+        "en": "For most verbs, put do/does (present) or did (past) before the subject: (Question word) + do/does/did + subject + base verb. For be (am/is/are/was/were), move be before the subject with no do.",
+        "fr": "Pour la plupart des verbes, placez do/does (présent) ou did (passé) avant le sujet : (Mot interrogatif) + do/does/did + sujet + verbe de base. Avec be, inversez simplement be et le sujet.",
+        "rw": "Ku nshinga nyinshi, shyira do/does (ubu) cyangwa did (byashize) mbere y'ukora igikorwa. Kuri be (am/is/are/was/were), yishyire mbere y'ukora igikorwa nta do."
+      },
+      "table": [
+        [
+          "With do / does / did",
+          "Where do you work? / What time does the shop open? / Did she call?"
+        ],
+        [
+          "With be",
+          "Are you ready? / Where is the clinic? / Was he at work?"
+        ]
+      ],
+      "examples": [
+        "Where do you work?",
+        "What time does the bank open?",
+        "Did you get my message yesterday?",
+        "Is Grace in the office today?"
+      ],
+      "trap": {
+        "en": "In spoken French, you can just raise your voice: 'Où tu travailles ?' In English, you MUST add do/does/did: 'Where do you work?' (never 'Where you work?').",
+        "fr": "À l'oral en français on dit « Où tu travailles ? ». En anglais, il faut obligatoirement do/does/did : « Where do you work? » (jamais « Where you work? »).",
+        "rw": "Mu Cyongereza ntuvuge 'Where you work?' — buri gihe shyiramo do/does/did: 'Where do you work?'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "____ the pharmacy open on Sundays?",
+          "options": [
+            "Does",
+            "Is",
+            "Do"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "'open' is a main verb and 'the pharmacy' = it → Does.",
+            "fr": "« open » est un verbe ordinaire et « the pharmacy » = it → Does.",
+            "rw": "'open' ni inshinga isanzwe kandi 'the pharmacy' = it → Does."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "Where ____ yesterday afternoon?",
+          "options": [
+            "did you go",
+            "you went",
+            "went you"
+          ],
+          "answer": 0,
+          "feedback": {
+            "en": "Question word + did + subject + base verb → Where did you go.",
+            "fr": "Mot interrogatif + did + sujet + verbe de base → Where did you go.",
+            "rw": "Ijambo ribaza + did + ukora + inshinga shingiro → Where did you go."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "What time ____ (do) your children leave for school?",
+          "answerText": "do",
+          "feedback": {
+            "en": "'your children' = they → do.",
+            "fr": "« your children » = they → do.",
+            "rw": "'your children' = they → do."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "____ you tired after the long meeting?",
+          "answerText": "Are",
+          "feedback": {
+            "en": "'tired' is an adjective (uses be), so start with Are (no do).",
+            "fr": "« tired » est un adjectif (verbe be), donc commencez par Are.",
+            "rw": "'tired' ni imiterere (ikoresha be), rero tangira na Are."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "How",
+            "much",
+            "does",
+            "this",
+            "cost?"
+          ],
+          "answerText": "How much does this cost?",
+          "feedback": {
+            "en": "How much + does + this + cost.",
+            "fr": "How much + does + this + cost.",
+            "rw": "How much + does + this + cost."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "Where",
+            "is",
+            "the",
+            "nearest",
+            "bus",
+            "stop?"
+          ],
+          "answerText": "Where is the nearest bus stop?",
+          "feedback": {
+            "en": "Question word + is + subject.",
+            "fr": "Mot interrogatif + is + sujet.",
+            "rw": "Ijambo ribaza + is + ikivugwa."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the missing do:",
+          "wrong": "Where you live in Nairobi?",
+          "answerText": "Where do you live in Nairobi?",
+          "feedback": {
+            "en": "Questions with 'live' need 'do': Where do you live?",
+            "fr": "Les questions avec « live » exigent « do » : Where do you live?",
+            "rw": "Ibibazo na 'live' bisaba 'do': Where do you live?"
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the word order:",
+          "wrong": "Why she didn't come to work?",
+          "answerText": "Why didn't she come to work?",
+          "feedback": {
+            "en": "Put didn't before the subject: Why didn't she come?",
+            "fr": "Placez didn't avant le sujet : Why didn't she come?",
+            "rw": "Shyira didn't mbere y'ukora: Why didn't she come?"
+          }
+        }
+      ],
+      "speak": [
+        "Where do you work?",
+        "What time does the shop open?",
+        "Are you ready to go?"
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three questions you would ask a new colleague or a shopkeeper."
+      }
+    },
+    {
+      "id": "g-pronouns-possessives",
+      "group": "sentences",
+      "level": "A1",
+      "title": "he / she, his / her",
+      "canDo": "I can choose he/she and his/her based on the person, not the object",
+      "rule": {
+        "en": "English chooses he/his for a man or boy, and she/her for a woman or girl. The word that follows (phone, bag, brother, car) does not change his or her.",
+        "fr": "L'anglais choisit he/his pour un homme ou garçon, et she/her pour une femme ou fille. Le mot qui suit (phone, bag, brother, car) ne change jamais his ou her.",
+        "rw": "Mu Cyongereza bahitamo he/his ku mugabo cyangwa umuhungu, na she/her ku mugore cyangwa umukobwa. Ikintu gikurikira ntigihindura his cyangwa her."
+      },
+      "table": [
+        [
+          "Man / boy",
+          "he (subject) · him (object) · his (belonging to him)"
+        ],
+        [
+          "Woman / girl",
+          "she (subject) · her (object) · her (belonging to her)"
+        ]
+      ],
+      "examples": [
+        "Grace lost her phone on the matatu, and she called it from work.",
+        "David forgot his keys at home, so he went back.",
+        "My sister is travelling with her husband.",
+        "Ask him if he has finished his lunch."
+      ],
+      "trap": {
+        "en": "Kinyarwanda does not mark he and she differently, so it is easy to mix them. French 'son / sa' agrees with the object ('son téléphone' for a woman), so French speakers often say 'Grace lost his phone'. In English, Grace is a woman → 'Grace lost her phone'.",
+        "fr": "En français, « son / sa » s'accorde avec l'objet (« son téléphone » même pour une femme). En anglais, on regarde le possesseur : Grace est une femme → « Grace lost her phone ».",
+        "rw": "Ikinyarwanda ntikigaragaza itandukaniro rya he na she, kandi mu Gifaransa 'son/sa' ikurikiza ikintu. Mu Cyongereza ukurikiza nyiracyo: Grace (umugore) → 'Grace lost her phone'."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "Grace is looking for ____ bag.",
+          "options": [
+            "his",
+            "her",
+            "him"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "Grace is a woman → her bag.",
+            "fr": "Grace est une femme → her bag.",
+            "rw": "Grace ni umugore → her bag."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "My brother works in town; ____ takes the early bus.",
+          "options": [
+            "she",
+            "he",
+            "his"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "My brother is a man (subject) → he.",
+            "fr": "My brother est un homme (sujet) → he.",
+            "rw": "My brother ni umugabo (ukora) → he."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Amina brought ____ (her / his) laptop to the meeting.",
+          "answerText": "her",
+          "feedback": {
+            "en": "Amina is a woman → her laptop.",
+            "fr": "Amina est une femme → her laptop.",
+            "rw": "Amina ni umugore → her laptop."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "Peter called ____ (his / her) mother after work.",
+          "answerText": "his",
+          "feedback": {
+            "en": "Peter is a man → his mother (even though mother is female!).",
+            "fr": "Peter est un homme → his mother (même si mother est féminin).",
+            "rw": "Peter ni umugabo → his mother (nubwo mother ari umugore!)."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "She",
+            "left",
+            "her",
+            "umbrella",
+            "at",
+            "home."
+          ],
+          "answerText": "She left her umbrella at home.",
+          "feedback": {
+            "en": "She → her umbrella.",
+            "fr": "She → her umbrella.",
+            "rw": "She → her umbrella."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "He",
+            "is",
+            "helping",
+            "his",
+            "sister",
+            "today."
+          ],
+          "answerText": "He is helping his sister today.",
+          "feedback": {
+            "en": "He → his sister.",
+            "fr": "He → his sister.",
+            "rw": "He → his sister."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the French-style possessive:",
+          "wrong": "Grace lost his phone at the market.",
+          "answerText": "Grace lost her phone at the market.",
+          "feedback": {
+            "en": "Grace is a woman → her phone.",
+            "fr": "Grace est une femme → her phone.",
+            "rw": "Grace ni umugore → her phone."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the pronoun:",
+          "wrong": "My aunt is a doctor; he works at the clinic.",
+          "answerText": "My aunt is a doctor; she works at the clinic.",
+          "feedback": {
+            "en": "My aunt is a woman → she works.",
+            "fr": "My aunt est une femme → she works.",
+            "rw": "My aunt ni umugore → she works."
+          }
+        }
+      ],
+      "speak": [
+        "Grace lost her phone, so she is calling from the office.",
+        "David is helping his sister today.",
+        "She works at a bank and loves her job."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write two sentences about a woman you know (using she/her) and two about a man you know (using he/his)."
+      }
+    },
+    {
+      "id": "g-negatives",
+      "group": "sentences",
+      "level": "A1–A2",
+      "title": "Negatives: don't / doesn't / didn't / isn't",
+      "canDo": "I can make negative sentences with only one negative word",
+      "rule": {
+        "en": "Use am not / isn't / aren't / wasn't / weren't for be, and don't / doesn't / didn't + base verb for other verbs. Use only ONE negative in a sentence: say I didn't see anything or I saw nothing (never 'I didn't see nothing').",
+        "fr": "Utilisez isn't/aren't/wasn't/weren't avec be, et don't/doesn't/didn't + verbe de base pour les autres verbes. Une seule négation par phrase : « I didn't see anything » ou « I saw nothing » (jamais « I didn't see nothing »).",
+        "rw": "Koresha isn't/aren't/wasn't/weren't kuri be, na don't/doesn't/didn't + inshinga shingiro ku zindi nshinga. Koresha ihakana RIMWE gusa mu nteruro: 'I didn't see anything' (ntuvuge 'I didn't see nothing')."
+      },
+      "table": [
+        [
+          "be",
+          "I'm not ready. / She isn't here. / They weren't late."
+        ],
+        [
+          "present simple",
+          "I don't know. / He doesn't work on Saturdays."
+        ],
+        [
+          "past simple",
+          "We didn't go. (base verb!)"
+        ],
+        [
+          "one negative",
+          "I didn't buy anything. (not 'didn't buy nothing')"
+        ]
+      ],
+      "examples": [
+        "I don't have enough cash for the matatu.",
+        "She doesn't live in Westlands anymore.",
+        "We didn't receive the email yesterday.",
+        "I didn't see anything on the table."
+      ],
+      "trap": {
+        "en": "French uses two parts ('Je n'ai rien vu'). In English, never put two negatives together: say 'I didn't see anything' (not 'I didn't see nothing') and 'I have never been there' (not 'I haven't never been').",
+        "fr": "Le français utilise deux mots négatifs (« Je n'ai rien vu »). En anglais, une seule négation suffit : « I didn't see anything » (jamais « I didn't see nothing »).",
+        "rw": "Mu Cyongereza hakoreshwa ihakana rimwe gusa: 'I didn't see anything' (si 'I didn't see nothing')."
+      },
+      "practice": [
+        {
+          "type": "choice",
+          "prompt": "She ____ work on Sundays.",
+          "options": [
+            "don't",
+            "doesn't",
+            "isn't"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "'work' is a main verb and subject is 'she' → doesn't.",
+            "fr": "« work » est un verbe ordinaire avec « she » → doesn't.",
+            "rw": "'work' ni inshinga isanzwe kuri 'she' → doesn't."
+          }
+        },
+        {
+          "type": "choice",
+          "prompt": "I didn't buy ____ at the market.",
+          "options": [
+            "nothing",
+            "anything",
+            "something"
+          ],
+          "answer": 1,
+          "feedback": {
+            "en": "After a negative verb (didn't buy), use 'anything' (not 'nothing').",
+            "fr": "Après un verbe négatif (didn't buy), utilisez « anything ».",
+            "rw": "Nyuma y'inshinga ihakana (didn't buy), koresha 'anything'."
+          }
+        },
+        {
+          "type": "gap",
+          "prompt": "We ____ (not / be) at the office yesterday.",
+          "answerText": "weren't",
+          "feedback": {
+            "en": "Negative past of 'be' with 'we' → weren't.",
+            "fr": "Passé négatif de « be » avec « we » → weren't.",
+            "rw": "Guhakana kwa 'be' mu bihe byashize kuri 'we' → weren't."
+          },
+          "accept": [
+            "were not"
+          ]
+        },
+        {
+          "type": "gap",
+          "prompt": "He ____ (not / call) me back last night.",
+          "answerText": "didn't call",
+          "feedback": {
+            "en": "Negative past simple → didn't + base verb (call).",
+            "fr": "Passé simple négatif → didn't + verbe de base (call).",
+            "rw": "Past simple mu guhakana → didn't + inshinga shingiro (call)."
+          },
+          "accept": [
+            "did not call"
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "I",
+            "don't",
+            "understand",
+            "this",
+            "form."
+          ],
+          "answerText": "I don't understand this form.",
+          "feedback": {
+            "en": "I + don't + base verb.",
+            "fr": "I + don't + verbe de base.",
+            "rw": "I + don't + inshinga shingiro."
+          }
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order:",
+          "chips": [
+            "There",
+            "isn't",
+            "any",
+            "milk",
+            "left."
+          ],
+          "answerText": "There isn't any milk left.",
+          "feedback": {
+            "en": "Negative with uncountable noun → isn't any.",
+            "fr": "Forme négative → isn't any.",
+            "rw": "Guhakana → isn't any."
+          }
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the double negative:",
+          "wrong": "I didn't say nothing to the driver.",
+          "answerText": "I didn't say anything to the driver.",
+          "feedback": {
+            "en": "Use only one negative: didn't say anything (or said nothing).",
+            "fr": "Une seule négation par phrase : didn't say anything.",
+            "rw": "Koresha ihakana rimwe gusa: didn't say anything."
+          },
+          "accept": [
+            "I said nothing to the driver."
+          ]
+        },
+        {
+          "type": "fix",
+          "prompt": "Fix the negative:",
+          "wrong": "She no works at the bank anymore.",
+          "answerText": "She doesn't work at the bank anymore.",
+          "feedback": {
+            "en": "Use doesn't + base verb (work), not 'no works'.",
+            "fr": "Utilisez doesn't + verbe de base (work), pas « no works ».",
+            "rw": "Koresha doesn't + inshinga shingiro (work), si 'no works'."
+          },
+          "accept": [
+            "She does not work at the bank anymore."
+          ]
+        }
+      ],
+      "speak": [
+        "I don't have enough change for the bus.",
+        "We didn't receive the message yesterday.",
+        "I didn't see anything on the desk."
+      ],
+      "useIt": {
+        "type": "text",
+        "prompt": "Write three negative sentences about things you don't do, didn't do yesterday, or aren't doing today."
+      }
+    }
+  ]
+}

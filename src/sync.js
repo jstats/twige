@@ -1,4 +1,5 @@
 import { mergeLists } from "./srs.js";
+import { mergeGrammarState } from "./grammar.js";
 
 export function progressKey(uid) {
   return uid ? `progress:${uid}` : "progress:guest";
@@ -44,6 +45,7 @@ export function mergeState(local = {}, cloud = {}, base = {}) {
       sw: [...new Set([...(local.completed?.sw || []), ...(cloud.completed?.sw || [])])],
     },
     reading: { ...(cloud.reading || {}), ...(local.reading || {}) },
+    grammar: mergeGrammarState(local.grammar, cloud.grammar),
     reviews: mergeLists(cloud.reviews, local.reviews),
     phrasebook: mergeLists(cloud.phrasebook, local.phrasebook),
     writing: mergeLists(cloud.writing, local.writing),

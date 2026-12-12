@@ -54,6 +54,7 @@ export const initial = {
   voiceURI: "",
   selectedLesson: { en: null, sw: null },
   completed: { en: [], sw: [] },
+  grammar: {},
   reviews: [],
   phrasebook: [],
   writing: [],
@@ -70,6 +71,7 @@ export function normalizeState(raw) {
   const s = { ...initial, ...(raw || {}) };
   s.completed = { en: [], sw: [], ...(s.completed || {}) };
   s.selectedLesson = { en: null, sw: null, ...(s.selectedLesson || {}) };
+  s.grammar = { ...(s.grammar || {}) };
   s.swVoice = Boolean(s.swVoice);
   s.name = String(s.name || "");
   return s;

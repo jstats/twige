@@ -8,6 +8,7 @@ import { stableShuffle, checkPracticeAnswer, correctDisplay, fullSentenceForRevi
 import { firebaseConfig } from "./config.js";
 import { toWav16k, toBase64 } from "./wav.js";
 import { splitPassage, compactReadingResult } from "./reading.js";
+import { topicState, nextTopic, markTopicProgress, grammarWeakTopics } from "./grammar.js";
 
 const $ = document.querySelector("#app");
 const FIREBASE = "https://www.gstatic.com/firebasejs/11.10.0/";
@@ -15,7 +16,7 @@ const FIREBASE = "https://www.gstatic.com/firebasejs/11.10.0/";
 // ---------- state ----------
 let authUid = await getActiveUid();
 let state = await load(authUid);
-let unit = {}, questions = [], readingData = null;
+let unit = {}, questions = [], readingData = null, grammarData = null;
 let route = "welcome";
 // screen-local UI state
 let step = 0, practice = 0, speakIndex = 0, selected = null, checked = false, showTranslation = false;
@@ -24,6 +25,7 @@ let checkIndex = 0, checkHistory = [];
 let activeRecorder = null, status = "", toastTimer = null;
 let pron = {}; // reading-feedback results by recording key
 let readingId = "", readingPart = 0;
+let grammarId = "", grammarStep = 0, grammarGuideFrom = "grammar";
 let authMode = "signin", pendingDisplayName = "", migrateGuestOnSignup = false;
 let syncState = authUid ? (navigator.onLine ? "syncing" : "offline") : "local";
 let syncMsg = "", lastSyncedAt = null;
@@ -33,8 +35,8 @@ const escape = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 try {
-  [unit.en, unit.sw, questions, readingData] = await Promise.all(
-    ["/content/en/unit-01.json", "/content/sw/unit-01.json", "/content/levelcheck/en.json", "/content/en/reading.json"].map((u) =>
+  [unit.en, unit.sw, questions, readingData, grammarData] = await Promise.all(
+    ["/content/en/unit-01.json", "/content/sw/unit-01.json", "/content/levelcheck/en.json", "/content/en/reading.json", "/content/en/grammar.json"].map((u) =>
       fetch(u).then((r) => { if (!r.ok) throw Error(u); return r.json(); }),
     ),
   );
@@ -47,6 +49,7 @@ try {
 const svg = (paths) => `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
 const ICO = {
   today: svg('<path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/>'),
+  grammar: svg('<path d="M4 6h16"/><path d="M4 12h10"/><path d="M4 18h14"/><circle cx="18" cy="12" r="2"/>'),
   review: svg('<polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>'),
   reading: svg('<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>'),
   phrasebook: svg('<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>'),
@@ -63,33 +66,42 @@ const ICO = {
 
 const i18n = {
   en: {
-    today: "Today", reading: "Reading", review: "Review", phrasebook: "Phrases", progress: "Progress", settings: "Settings",
+    today: "Today", reading: "Reading", grammar: "Grammar", review: "Review", phrasebook: "Phrases", progress: "Progress", settings: "Settings",
     todayHead: "Today: about 20 minutes", todaySub: "Choose one language for today. Your review is included.",
     start: "Start", anza: "Anza", cont: "Continue", close: "Close", back: "Back",
     checkAns: "Check answer", nextQ: "Next question", nextSpeak: "Continue to speaking",
     showAns: "Show the answer", again: "Didn’t know", effort: "With effort", easy: "Easy",
     save: "Save", lessonsTitle: "All 5 lessons (pick or replay)", done: "Done",
     progressHead: "What I can do now", phraseHead: "My phrasebook", reviewHead: "Review · 5 min",
+    grammarHead: "English grammar", grammarSub: "Short rules, French & Kinyarwanda traps, and practice. Open any topic in any order.",
+    guide: "Guide", notStarted: "Not started", practising: "Practising", grammarNext: "Grammar: next topic",
+    seeFullRule: "See the full rule in Grammar",
     listen: "Listen", slower: "Slower", savePhrase: "Save to phrasebook",
   },
   fr: {
-    today: "Aujourd’hui", reading: "Lecture", review: "Révision", phrasebook: "Phrases", progress: "Progrès", settings: "Paramètres",
+    today: "Aujourd’hui", reading: "Lecture", grammar: "Grammaire", review: "Révision", phrasebook: "Phrases", progress: "Progrès", settings: "Paramètres",
     todayHead: "Aujourd’hui : environ 20 minutes", todaySub: "Choisis une langue pour aujourd’hui. Ta révision est incluse.",
     start: "Commencer", anza: "Anza", cont: "Continuer", close: "Fermer", back: "Retour",
     checkAns: "Vérifier", nextQ: "Question suivante", nextSpeak: "Passer à l'oral",
     showAns: "Voir la réponse", again: "À revoir", effort: "Avec effort", easy: "Facile",
     save: "Enregistrer", lessonsTitle: "Les 5 leçons (choisir ou rejouer)", done: "Terminé",
     progressHead: "Ce que je sais faire", phraseHead: "Mon carnet de phrases", reviewHead: "Révision · 5 min",
+    grammarHead: "Grammaire anglaise", grammarSub: "Règles courtes, pièges du français et du kinyarwanda, et exercices. Ouvre n'importe quel sujet.",
+    guide: "Mémo", notStarted: "À faire", practising: "En cours", grammarNext: "Grammaire : sujet suivant",
+    seeFullRule: "Voir la règle complète en Grammaire",
     listen: "Écouter", slower: "Plus lent", savePhrase: "Ajouter au carnet",
   },
   rw: {
-    today: "Uyu munsi", reading: "Gusoma", review: "Isubiramo", phrasebook: "Amagambo", progress: "Iterambere", settings: "Igenamiterere",
+    today: "Uyu munsi", reading: "Gusoma", grammar: "Ikibonezamvugo", review: "Isubiramo", phrasebook: "Amagambo", progress: "Iterambere", settings: "Igenamiterere",
     todayHead: "Uyu munsi: hafi iminota 20", todaySub: "Hitamo ururimi rumwe rw'uyu munsi. Isubiramo ririmo.",
     start: "Tangira", anza: "Anza", cont: "Komeza", close: "Funga", back: "Subira inyuma",
     checkAns: "Reba igisubizo", nextQ: "Ikibazo gikurikira", nextSpeak: "Komeza ku kuvuga",
     showAns: "Erekana igisubizo", again: "Sinibuka", effort: "Byangoye gato", easy: "Byoroshye",
     save: "Bika", lessonsTitle: "Amasomo 5 yose (hitamo cyangwa usubiremo)", done: "Byarangiye",
     progressHead: "Ibyo nshobora gukora ubu", phraseHead: "Igitabo cy'interuro zanjye", reviewHead: "Isubiramo · 5 min",
+    grammarHead: "Ikibonezamvugo cy'Icyongereza", grammarSub: "Amategeko magufi, imitego y'Igifaransa n'Ikinyarwanda, n'imyitozo. Fungura isomo ushaka.",
+    guide: "Incamake", notStarted: "Ntituratangira", practising: "Ari kwimenyereza", grammarNext: "Ikibonezamvugo: isomo rikurikira",
+    seeFullRule: "Reba itegeko ryuzuye mu Kibonezamvugo",
     listen: "Umva", slower: "Buhoro", savePhrase: "Bika mu gitabo",
   },
 };
@@ -101,7 +113,7 @@ const draft = (lang) => (lang === "sw" ? '<span class="pill">Draft · to be chec
 const button = (label, action, cls = "button", extra = "", iconHtml = "") =>
   `<button class="${cls}" data-action="${action}" ${extra}>${iconHtml}${escape(label)}</button>`;
 const nav = () =>
-  `<nav class="nav" aria-label="Main navigation">${["today", "reading", "review", "phrasebook", "progress"]
+  `<nav class="nav" aria-label="Main navigation">${["today", "reading", "grammar", "review", "progress"]
     .map((r) => `<a href="#${r}" class="${route === r ? "active" : ""}" ${route === r ? 'aria-current="page"' : ""}>${ICO[r]}${escape(tr(r))}</a>`)
     .join("")}</nav>`;
 const shell = (body, withNav = true) => `<main class="shell">${body}</main>${withNav ? nav() : ""}`;
@@ -118,6 +130,8 @@ function currentIndex() {
 }
 const current = () => lessons()[currentIndex()];
 const currentPassage = () => (readingData.passages || []).find((p) => p.id === readingId) || readingData.passages?.[0];
+const currentTopic = () => (grammarData?.topics || []).find((t) => t.id === grammarId) || grammarData?.topics?.[0];
+const activePracticeHost = () => (route === "grammar-topic" ? currentTopic() : current());
 const todaysQueue = () => dueToday(state.reviews, day(), state.reviewLog);
 
 function order(id, n) {
@@ -157,7 +171,7 @@ const goto = (r) => {
 function captureDrafts() {
   const l = current();
   const useEl = document.querySelector("#use-answer");
-  if (useEl) { drafts.useKey = l.id; drafts.useText = useEl.value; }
+  if (useEl) { drafts.useKey = route === "grammar-topic" ? currentTopic()?.id : l.id; drafts.useText = useEl.value; }
   const taskEl = document.querySelector("#task-answer");
   if (taskEl) { drafts.taskLang = state.language; drafts.taskText = taskEl.value; }
   const checkEl = document.querySelector("#check-write");
@@ -413,6 +427,15 @@ function todayScreen() {
   </details>
   <div class="card"><h2>${escape(tr("reviewHead"))}</h2><p>${n ? `${n} words and sentences due, both languages` : "Nothing due right now."}</p>${n ? button("Go", "review") : ""}</div>
   <div class="card"><div class="eyebrow">ENGLISH READING · ${(readingData.passages || []).length} PASSAGES</div><h2>Reading practice</h2><p>Short Nairobi life and work passages, checked word by word.${(() => { const d = (readingData.passages || []).filter((p) => state.reading?.[p.id]?.done).length; return d ? ` ${d} of ${readingData.passages.length} finished.` : ""; })()}</p>${button("Open reading", "reading", "button secondary", "", ICO.reading)}</div>
+  ${(() => {
+    const nextG = nextTopic(grammarData?.topics || [], state.grammar);
+    const doneG = (grammarData?.topics || []).filter((t) => topicState(t.id, state.grammar) === "done").length;
+    const totalG = (grammarData?.topics || []).length;
+    return `<div class="card"><div class="eyebrow">${escape(tr("grammarNext"))} · ${doneG} OF ${totalG}</div>
+    <h2>${nextG ? escape(nextG.title) : "All grammar topics finished"}</h2>
+    <p>${nextG ? `${escape(nextG.level)} · ${escape(nextG.canDo)}` : "Open Grammar to review any rule or practise again."}</p>
+    <div class="row">${nextG ? button(tr("start"), `open-grammar:${nextG.id}`, "button secondary", "", ICO.grammar) : ""}${button("All topics", "grammar", "button secondary")}</div></div>`;
+  })()}
   <p class="muted small">Extra time? The other language is optional today.</p>
   <div class="card warm"><div class="eyebrow">THIS WEEK’S TASK</div><h2>${escape(unit[state.language].weeklyTask.prompt)}</h2>${button("Open task", "task", "button secondary")}</div>
   ${state.answers.length ? "" : `<p>${button("Take the English level check", "check-start", "button secondary")}</p>`}`;
@@ -550,7 +573,8 @@ function lessonScreen() {
   }
   if (step === 2) {
     html += `<div class="card warm"><h2>Today’s pattern</h2><p>${escape(explainText(l.pattern.explain))}</p>${fallbackNote(l.pattern.explain)}
-    ${l.pattern.examples.map((x) => `<p><strong>${escape(x)}</strong></p>`).join("")}</div>`;
+    ${l.pattern.examples.map((x) => `<p><strong>${escape(x)}</strong></p>`).join("")}
+    ${l.pattern.grammarTopic ? `<div class="spacer"></div>${button(tr("seeFullRule"), `open-grammar:${l.pattern.grammarTopic}`, "button secondary", "", ICO.grammar)}` : ""}</div>`;
     if (l.pattern.compare?.rw) html += `<div class="card"><div class="eyebrow">COMPARE WITH KINYARWANDA</div><p><strong>${escape(l.pattern.compare.rw)}</strong></p></div>`;
   }
   if (step === 3) {
@@ -669,10 +693,16 @@ function progressScreen() {
   const known = state.reviews.filter((x) => x.box >= 2).length;
   const recentWriting = [...(state.writing || [])].sort((a, b) => (b.updated || 0) - (a.updated || 0)).slice(0, 8);
   const allLessons = [...(unit.en?.lessons || []), ...(unit.sw?.lessons || [])];
-  const lessonTitle = (id) => allLessons.find((x) => x.id === id)?.title || id;
+  const lessonTitle = (id) => allLessons.find((x) => x.id === id)?.title || (grammarData?.topics || []).find((t) => t.id === id)?.title || id;
+  const grammarTopics = grammarData?.topics || [];
+  const grammarDone = grammarTopics.filter((t) => topicState(t.id, state.grammar) === "done").length;
+  const weakGrammar = grammarWeakTopics(state.reviews, grammarTopics);
 
   return `<h1>${escape(tr("progressHead"))}</h1>
   <div class="row stats"><div class="card"><strong>${state.days}</strong><p>days learning</p></div><div class="card"><strong>${known}</strong><p>words known</p></div><div class="card"><strong>${todaysQueue().length}</strong><p>due today</p></div></div>
+  <div class="card"><div class="top"><div><div class="eyebrow">PHRASEBOOK</div><h2>${escape(tr("phraseHead"))}</h2><p class="small muted">${state.phrasebook.length} saved · everything here comes back in your review</p></div>${button("Open", "phrasebook", "button secondary", "", ICO.phrasebook)}</div></div>
+  <div class="card"><div class="top"><div><div class="eyebrow">ENGLISH GRAMMAR</div><h2>${grammarDone} of ${grammarTopics.length} topics done</h2><p class="small muted">Open any topic or cheat-sheet guide at any time.</p></div>${button("Open", "grammar", "button secondary", "", ICO.grammar)}</div>
+  ${weakGrammar.length ? `<div class="classwork-item"><div class="eyebrow">TOPICS IN YOUR REVIEW</div><div class="lesson-list">${weakGrammar.slice(0, 4).map(({ topic, count }) => `<button type="button" class="lesson-row" data-action="open-grammar:${escape(topic.id)}"><span><strong>${escape(topic.title)}</strong></span><span class="pill">${count} in review</span></button>`).join("")}</div></div>` : ""}</div>
   ${["en", "sw"].map((lang) => `<h2>${lang === "en" ? "English" : "Kiswahili"}</h2>${unit[lang].canDo
     .map((text, i) => {
       const ok = done[lang]?.includes(unit[lang].lessons[i]?.id);
@@ -810,6 +840,122 @@ function passageScreen() {
   ${prog.done && readingPart < parts.length - 1 ? `<p>${button("View whole passage", "read-summary", "button secondary")}</p>` : ""}`;
 }
 
+const GRAMMAR_STEPS = ["Rule", "Trap", "Practise", "Say it", "Use it"];
+
+function renderTimeline(tl) {
+  if (!tl) return "";
+  const act = tl.active || "";
+  return `<div class="timeline" aria-label="Timeline">
+    <div class="tl-node ${act === "past" || act === "past-to-now" || act === "all" ? "active" : ""}"><span class="eyebrow">Past</span><span>${escape(tl.past || "")}</span></div>
+    <div class="tl-node ${act === "now" || act === "past-to-now" || act === "all" ? "active" : ""}"><span class="eyebrow">Now</span><span>${escape(tl.now || "")}</span></div>
+    <div class="tl-node ${act === "future" || act === "all" ? "active" : ""}"><span class="eyebrow">Future</span><span>${escape(tl.future || "")}</span></div>
+  </div>`;
+}
+
+function renderGrammarTable(table) {
+  if (!Array.isArray(table) || !table.length) return "";
+  return `<table class="grammar-table"><tbody>${table.map((row) => `<tr>${row.map((cell) => `<td>${escape(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+}
+
+function renderGrammarExamples(examples = []) {
+  return examples.map((ex, i) => `<div class="example-row"><span>${escape(ex)}</span>${button(tr("listen"), `say-grammar-ex:${i}`, "button secondary", "", ICO.play)}</div>`).join("");
+}
+
+function grammarStateBadge(t) {
+  const st = topicState(t.id, state.grammar);
+  if (st === "done") return `<span class="pill teal-pill">${escape(tr("done"))} · I can…</span>`;
+  if (st === "practising") return `<span class="pill">${escape(tr("practising"))}</span>`;
+  return `<span class="small muted">${escape(tr("notStarted"))}</span>`;
+}
+
+function grammarScreen() {
+  const groups = grammarData?.groups || [];
+  const topics = grammarData?.topics || [];
+  const doneCount = topics.filter((t) => topicState(t.id, state.grammar) === "done").length;
+  return `<div class="top"><span class="eyebrow">ENGLISH GRAMMAR</span>${button(tr("settings"), "settings", "button secondary", "", ICO.settings)}</div>
+  <h1>${escape(tr("grammarHead"))}</h1>
+  <p>${escape(tr("grammarSub"))} (${doneCount} of ${topics.length} done)</p>
+  ${state.explain === "rw" ? '<p class="pill">Ikinyarwanda: draft</p>' : ""}
+  ${groups.map((g) => {
+    const items = topics.filter((t) => t.group === g.id);
+    return `<div class="card">
+      <div class="eyebrow">${escape(g.title)}</div>
+      <div class="lesson-list">
+        ${items.map((t) => `<div class="grammar-item">
+          <button type="button" class="lesson-row" data-action="open-grammar:${escape(t.id)}">
+            <span><strong>${escape(t.title)}</strong><br><span class="small muted">${escape(t.level)}</span></span>
+            <span>${grammarStateBadge(t)}</span>
+          </button>
+          <button type="button" class="guide-btn" data-action="open-guide:${escape(t.id)}" aria-label="Guide for ${escape(t.title)}">${escape(tr("guide"))}</button>
+        </div>`).join("")}
+      </div>
+    </div>`;
+  }).join("")}`;
+}
+
+function grammarGuideScreen() {
+  const t = currentTopic();
+  if (!t) return `<div class="top">${button(tr("back"), "grammar", "button secondary", "", ICO.back)}</div><p>Topic not found.</p>`;
+  const backAction = grammarGuideFrom === "grammar-topic" ? "grammar-topic" : "grammar";
+  return `<div class="top">${button(tr("back"), backAction, "button secondary", "", ICO.back)}<span class="eyebrow">${escape(t.level)} · ${escape(tr("guide").toUpperCase())}</span></div>
+  <h1>${escape(t.title)}</h1>
+  ${state.explain === "rw" ? '<p class="pill">Ikinyarwanda: draft</p>' : ""}
+  <div class="card warm">
+    <div class="eyebrow">THE RULE</div>
+    <p>${escape(explainText(t.rule))}</p>${fallbackNote(t.rule)}
+    ${renderTimeline(t.timeline)}
+    ${renderGrammarTable(t.table)}
+  </div>
+  ${t.trap ? `<div class="card"><div class="eyebrow">THE TRAP</div><p>${escape(explainText(t.trap))}</p>${fallbackNote(t.trap)}</div>` : ""}
+  <div class="card"><div class="eyebrow">EXAMPLES</div>${renderGrammarExamples(t.examples)}</div>
+  ${button("Practise this topic", `open-grammar:${t.id}`, "button", "", ICO.play)}`;
+}
+
+function grammarTopicScreen() {
+  const t = currentTopic();
+  if (!t) return `<div class="top">${button(tr("back"), "grammar", "button secondary", "", ICO.back)}</div><p>Topic not found.</p>`;
+  let html = `<div class="top">${button(tr("close"), "grammar", "button secondary", "", ICO.back)}<span class="eyebrow">Step ${grammarStep + 1} of 5 · ${GRAMMAR_STEPS[grammarStep]}</span></div>
+  <div class="steps" aria-hidden="true">${GRAMMAR_STEPS.map((_, i) => `<i class="${i <= grammarStep ? "on" : ""}"></i>`).join("")}</div>
+  <div class="top"><h1>${escape(t.title)}</h1>${button(tr("guide"), `open-guide-from-topic:${t.id}`, "button secondary")}</div>
+  <p><span class="pill">${escape(t.level)}</span>${state.explain === "rw" ? ' <span class="pill">Ikinyarwanda: draft</span>' : ""}</p>`;
+
+  if (grammarStep === 0) {
+    html += `<div class="card warm"><div class="eyebrow">THE RULE</div><p>${escape(explainText(t.rule))}</p>${fallbackNote(t.rule)}
+    ${renderTimeline(t.timeline)}
+    ${renderGrammarTable(t.table)}</div>
+    <div class="card"><div class="eyebrow">EXAMPLES</div>${renderGrammarExamples(t.examples)}</div>
+    <div class="spacer"></div>${button(tr("cont"), "grammar-step-next")}`;
+  } else if (grammarStep === 1) {
+    html += t.trap
+      ? `<div class="card warm"><div class="eyebrow">FRENCH & KINYARWANDA TRAP</div><p>${escape(explainText(t.trap))}</p>${fallbackNote(t.trap)}</div>`
+      : `<div class="card"><div class="eyebrow">NOTE</div><p>No special French or Kinyarwanda trap here — focus on the examples and practice.</p></div>`;
+    html += `<div class="spacer"></div>${button(tr("cont"), "grammar-step-next")}`;
+  } else if (grammarStep === 2) {
+    html += renderPracticeStep(t);
+  } else if (grammarStep === 3) {
+    const sentence = t.speak[speakIndex];
+    const rk = RECORD_KEYS["record-grammar"]();
+    html += `<p>Listen, then say it aloud. Record yourself and check your pronunciation.</p>
+    <div class="card"><div class="eyebrow">SENTENCE ${speakIndex + 1} OF ${t.speak.length}</div><h2>${escape(sentence)}</h2>
+    <div class="row">${button(tr("listen"), "grammar-model", "button secondary", "", ICO.play)}${button(activeRecorder ? "Stop recording" : "Record me", "record-grammar", activeRecorder ? "button" : "button secondary", "", activeRecorder ? ICO.stop : ICO.mic)}</div>
+    <div class="row">${button("Hear me", "hear-grammar", "button secondary", "", ICO.play)}${button("Hear both", "grammar-hear-both", "button secondary")}</div>
+    <div class="row">${button("Check my pronunciation", "check-pron:grammar", "button")}</div>${pronBox(rk)}</div>
+    <div class="spacer"></div>${button(speakIndex < t.speak.length - 1 ? "Next sentence" : tr("cont"), "grammar-speak-next")}`;
+  } else if (grammarStep === 4) {
+    const prevReplies = (state.writing || []).filter((w) => w.lesson === t.id);
+    const lastReply = prevReplies[prevReplies.length - 1];
+    const savedDraft = drafts.useKey === t.id ? drafts.useText : "";
+    html += `<div class="card warm"><h2>Use it</h2><p>${escape(t.useIt.prompt)}</p>
+    <label for="use-answer">Your writing</label><textarea id="use-answer">${escape(savedDraft)}</textarea>
+    <div class="row">${button(activeRecorder ? "Stop recording" : "Record a reply", "record-grammar-use", activeRecorder ? "button" : "button secondary", "", activeRecorder ? ICO.stop : ICO.mic)}${button("Hear my reply", "hear-grammar-use", "button secondary", "", ICO.play)}</div>
+    ${lastReply ? `<p class="small"><strong>Saved earlier (${escape(lastReply.date)}):</strong> ${escape(lastReply.text)}</p>` : ""}
+    <p class="small muted">Saved to your account, not marked.</p></div>
+    <div class="card"><div class="eyebrow">I CAN…</div><p><strong>${escape(t.canDo)}</strong></p></div>
+    ${button("Finish topic", "grammar-finish", "button", "", ICO.check)}`;
+  }
+  return html;
+}
+
 function settingsScreen() {
   const swAvailable = hasSwVoice();
   const pill = syncLabel();
@@ -858,9 +1004,9 @@ function showToast(msg) {
 
 function render() {
   setPreferredVoice(state.voiceURI);
-  const screens = { welcome: welcomeScreen, auth: authScreen, today: todayScreen, reading: readingScreen, passage: passageScreen, lesson: lessonScreen, check: checkScreen, results: resultsScreen, review: reviewScreen, phrasebook: phrasebookScreen, progress: progressScreen, task: taskScreen, settings: settingsScreen };
+  const screens = { welcome: welcomeScreen, auth: authScreen, today: todayScreen, reading: readingScreen, passage: passageScreen, grammar: grammarScreen, "grammar-topic": grammarTopicScreen, "grammar-guide": grammarGuideScreen, lesson: lessonScreen, check: checkScreen, results: resultsScreen, review: reviewScreen, phrasebook: phrasebookScreen, progress: progressScreen, task: taskScreen, settings: settingsScreen };
   const body = (screens[route] || todayScreen)();
-  $.innerHTML = shell(body, !["welcome", "auth", "check", "results", "lesson", "passage"].includes(route));
+  $.innerHTML = shell(body, !["welcome", "auth", "check", "results", "lesson", "passage", "grammar-topic", "grammar-guide"].includes(route));
   if (status) {
     showToast(status);
     status = "";
@@ -868,8 +1014,8 @@ function render() {
 }
 
 // ---------- actions ----------
-function enqueue(id, prompt, answer, lang = state.language, tag = "everyday") {
-  if (!state.reviews.some((x) => x.id === id)) state.reviews = merge(state.reviews, add({ id, prompt, answer, lang, tag }));
+function enqueue(id, prompt, answer, lang = state.language, tag = "everyday", source = null) {
+  if (!state.reviews.some((x) => x.id === id)) state.reviews = merge(state.reviews, add({ id, prompt, answer, lang, tag, ...(source ? { source } : {}) }));
 }
 function countDay() {
   if (state.lastDay !== day()) { state.days++; state.lastDay = day(); }
@@ -889,8 +1035,10 @@ const RECORD_KEYS = {
   "record-task": () => recKey(`task-${state.language}`),
   "record-read": () => recKey(`read-${current().id}`),
   "record-passage": () => recKey(`reading-${currentPassage().id}-${readingPart}`),
+  "record-grammar": () => recKey(`grammar-${currentTopic()?.id}-${speakIndex}`),
+  "record-grammar-use": () => recKey(`grammar-use-${currentTopic()?.id}`),
 };
-const HEAR_KEYS = { "hear-read": "record-read", "hear-me": "record", "hear-use": "record-use", "hear-check": "record-check", "hear-task": "record-task", "hear-passage": "record-passage" };
+const HEAR_KEYS = { "hear-read": "record-read", "hear-me": "record", "hear-use": "record-use", "hear-check": "record-check", "hear-task": "record-task", "hear-passage": "record-passage", "hear-grammar": "record-grammar", "hear-grammar-use": "record-grammar-use" };
 
 async function stopRecording() {
   if (!activeRecorder) return;
@@ -918,7 +1066,7 @@ async function action(a) {
 
   if (a.startsWith("auth-mode:")) { authMode = a.slice(10); return render(); }
   if (a.startsWith("choose-")) { state.language = a.slice(7); await persist(); return goto(route === "welcome" ? "today" : route); }
-  if (["today", "reading", "review", "phrasebook", "progress", "settings", "task", "auth"].includes(a)) return goto(a);
+  if (["today", "reading", "grammar", "grammar-topic", "review", "phrasebook", "progress", "settings", "task", "auth"].includes(a)) return goto(a);
   if (a === "toggle-sw-voice") {
     state.swVoice = !state.swVoice;
     await persist();
@@ -978,6 +1126,78 @@ async function action(a) {
   if (a === "read-restart") {
     readingPart = 0;
     return render();
+  }
+
+  // grammar
+  if (a.startsWith("open-grammar:")) {
+    grammarId = a.slice(13);
+    grammarStep = 0;
+    practice = 0;
+    speakIndex = 0;
+    resetPracticeState();
+    state.grammar = markTopicProgress(state.grammar, grammarId, { step: 0 });
+    await persist();
+    return goto("grammar-topic");
+  }
+  if (a.startsWith("open-guide:") || a.startsWith("open-guide-from-topic:")) {
+    const fromTopic = a.startsWith("open-guide-from-topic:");
+    grammarId = fromTopic ? a.slice(22) : a.slice(11);
+    grammarGuideFrom = fromTopic ? "grammar-topic" : "grammar";
+    return goto("grammar-guide");
+  }
+  if (a.startsWith("say-grammar-ex:")) {
+    const t = currentTopic();
+    const ex = t?.examples?.[Number(a.slice(15))];
+    if (ex) speak(ex, "en");
+    return;
+  }
+  if (a === "grammar-step-next") {
+    grammarStep++;
+    const t = currentTopic();
+    if (t) {
+      state.grammar = markTopicProgress(state.grammar, t.id, { step: grammarStep });
+      await persist();
+    }
+    return render();
+  }
+  if (a === "grammar-model") {
+    const t = currentTopic();
+    if (t?.speak?.[speakIndex]) speak(t.speak[speakIndex], "en");
+    return;
+  }
+  if (a === "grammar-hear-both") {
+    const t = currentTopic();
+    if (t?.speak?.[speakIndex]) {
+      const p = speak(t.speak[speakIndex], "en");
+      if (p) await p;
+    }
+    if (!(await playback(RECORD_KEYS["record-grammar"]()))) { status = "Record yourself first."; render(); }
+    return;
+  }
+  if (a === "grammar-speak-next") {
+    const t = currentTopic();
+    if (t && speakIndex < t.speak.length - 1) speakIndex++;
+    else {
+      grammarStep++;
+      if (t) {
+        state.grammar = markTopicProgress(state.grammar, t.id, { step: grammarStep });
+        await persist();
+      }
+    }
+    return render();
+  }
+  if (a === "grammar-finish") {
+    const t = currentTopic();
+    const text = document.querySelector("#use-answer")?.value?.trim();
+    if (text && t) {
+      state.writing = [...(state.writing || []), { id: crypto.randomUUID(), lesson: t.id, prompt: t.useIt.prompt, text, lang: "en", date: day(), updated: Date.now() }];
+    }
+    if (t) state.grammar = markTopicProgress(state.grammar, t.id, { done: true, step: 4 });
+    drafts.useKey = ""; drafts.useText = "";
+    countDay();
+    await persist();
+    status = "Topic finished. Your “I can…” is updated.";
+    return goto("grammar");
   }
 
   // lesson selection & launch
@@ -1054,7 +1274,8 @@ async function action(a) {
   if (a.startsWith("answer:")) { if (!checked) { selected = Number(a.slice(7)); render(); } return; }
   if (a.startsWith("order-pick:")) {
     if (checked) return;
-    const q = l.practice[practice];
+    const host = activePracticeHost();
+    const q = host.practice[practice];
     const chipId = Number(a.slice(11));
     if (!orderPicked.some((c) => c.id === chipId) && q.chips[chipId] !== undefined) {
       orderPicked.push({ id: chipId, text: q.chips[chipId] });
@@ -1069,7 +1290,9 @@ async function action(a) {
   }
   if (a === "order-clear") { if (!checked) { orderPicked = []; render(); } return; }
   if (a === "practice-check") {
-    const q = l.practice[practice];
+    const host = activePracticeHost();
+    const isGrammar = route === "grammar-topic";
+    const q = host.practice[practice];
     const type = q.type || "choice";
     if (type === "choice" && selected === null) { status = "Choose an answer first."; return render(); }
     if (type === "order" && !orderPicked.length) { status = "Tap the words to build your answer first."; return render(); }
@@ -1080,13 +1303,29 @@ async function action(a) {
     checked = true;
     const userVal = type === "choice" ? selected : type === "order" ? orderPicked.map((c) => c.text) : typedAnswer;
     if (!checkPracticeAnswer(q, userVal)) {
-      enqueue(`${l.id}-q${practice}`, q.prompt || q.wrong, fullSentenceForReview(q), state.language, l.strand);
+      enqueue(
+        `${host.id}-q${practice}`,
+        q.prompt || q.wrong,
+        fullSentenceForReview(q),
+        isGrammar ? "en" : state.language,
+        isGrammar ? "grammar" : host.strand,
+        isGrammar ? `grammar:${host.id}` : null,
+      );
+    }
+    if (isGrammar) {
+      state.grammar = markTopicProgress(state.grammar, host.id, { step: 2, practised: practice + 1 });
     }
     await persist(); return render();
   }
   if (a === "practice-next") {
+    const host = activePracticeHost();
     resetPracticeState();
-    if (practice < l.practice.length - 1) practice++; else { practice = 0; step++; }
+    if (practice < host.practice.length - 1) practice++;
+    else {
+      practice = 0;
+      if (route === "grammar-topic") grammarStep++;
+      else step++;
+    }
     return render();
   }
   if (a === "model") {
@@ -1104,12 +1343,14 @@ async function action(a) {
   if (a.startsWith("check-pron:")) {
     const l = current();
     const p = currentPassage();
+    const t = currentTopic();
     const which = a.slice(11);
     const isPassage = which === "passage";
-    const key = isPassage ? RECORD_KEYS["record-passage"]() : which === "read" ? RECORD_KEYS.read() : RECORD_KEYS.record();
-    const text = isPassage ? (splitPassage(p?.sentences || [])[readingPart] || "") : which === "read" ? yourPart(l) : l.speak[speakIndex];
-    const lang = isPassage ? "en" : state.language;
-    const tag = isPassage ? (p?.topic || "everyday") : l.strand;
+    const isGrammar = which === "grammar";
+    const key = isPassage ? RECORD_KEYS["record-passage"]() : isGrammar ? RECORD_KEYS["record-grammar"]() : which === "read" ? RECORD_KEYS.read() : RECORD_KEYS.record();
+    const text = isPassage ? (splitPassage(p?.sentences || [])[readingPart] || "") : isGrammar ? (t?.speak?.[speakIndex] || "") : which === "read" ? yourPart(l) : l.speak[speakIndex];
+    const lang = (isPassage || isGrammar) ? "en" : state.language;
+    const tag = isPassage ? (p?.topic || "everyday") : isGrammar ? "grammar" : l.strand;
     if (!user) { pron[key] = { error: "Sign in (Settings) to use reading feedback." }; return render(); }
     if (!navigator.onLine) { pron[key] = { error: "Reading feedback needs the internet." }; return render(); }
     const blob = await get(key, "recordings");

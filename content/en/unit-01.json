@@ -100,6 +100,7 @@
    ],
    "pattern": {
     "name": "will for promises",
+    "grammarTopic": "g-future",
     "explain": {
      "en": "When you decide or promise something while you are speaking, use will. In speech it is usually short: I'll. After 'as soon as' and 'when', use the present, even for the future: as soon as I arrive (not 'as soon as I will arrive').",
      "fr": "Pour une décision ou une promesse faite en parlant, on utilise will, souvent contracté : I'll. Après « as soon as » et « when », on met le présent, même pour le futur : as soon as I arrive (et non « as soon as I will arrive »). En français on dit « dès que j'arriverai », mais pas en anglais.",
@@ -292,6 +293,7 @@
    ],
    "pattern": {
     "name": "present simple vs present continuous",
+    "grammarTopic": "g-present-continuous",
     "explain": {
      "en": "Present simple for things that are usually true: I work with the customer team. Present continuous (am/is/are + -ing) for things happening now or around now: I'm preparing a report this week. French uses one present tense for both; English uses two.",
      "fr": "Présent simple pour ce qui est habituel ou toujours vrai : I work with the customer team. Présent continu (am/is/are + -ing) pour ce qui se passe maintenant ou en ce moment : I'm preparing a report this week. Le français a un seul présent ; l'anglais en a deux.",
@@ -687,6 +689,7 @@
    ],
    "pattern": {
     "name": "I'd like to + days and times",
+    "grammarTopic": "g-prep-time",
     "explain": {
      "en": "I'd like to + verb is a polite way to say what you want: I'd like to book an appointment. Use 'on' with days (on Wednesday), 'at' with clock times (at 3:30), and 'in' with parts of the day (in the afternoon).",
      "fr": "I'd like to + verbe permet de dire poliment ce qu'on veut : I'd like to book an appointment. On met « on » avec les jours (on Wednesday), « at » avec l'heure (at 3:30) et « in » avec les moments de la journée (in the afternoon).",
@@ -867,6 +870,7 @@
    ],
    "pattern": {
     "name": "three tenses in one email",
+    "grammarTopic": "g-tense-map",
     "explain": {
      "en": "A short work email often uses three forms: present simple for a timetable (the meeting starts at 2), present continuous for what you are doing now (I'm preparing the notes), and will for a promise (I'll send them before lunch).",
      "fr": "Un court e-mail professionnel utilise souvent trois formes : le présent simple pour un horaire (the meeting starts at 2), le présent continu pour ce que l'on fait en ce moment (I'm preparing the notes) et will pour une promesse (I'll send them before lunch).",
